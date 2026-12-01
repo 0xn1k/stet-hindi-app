@@ -1,11 +1,52 @@
 {
-  "contentVersion": "2026-12-01T19:05:58Z",
+  "contentVersion": "2026-12-01T19:23:03Z",
   "daily": [
     {
       "date": "2026-12-01",
       "file": "daily/2026-12-01.json",
       "version": "a5922fff8cbe"
+    },
+    {
+      "date": "2026-12-07",
+      "file": "daily/2026-12-07.json",
+      "version": "24a0f8d4bd4e"
+    },
+    {
+      "date": "2026-12-08",
+      "file": "daily/2026-12-08.json",
+      "version": "8dff43739f40"
+    },
+    {
+      "date": "2026-12-09",
+      "file": "daily/2026-12-09.json",
+      "version": "de303b0707f8"
+    },
+    {
+      "date": "2026-12-10",
+      "file": "daily/2026-12-10.json",
+      "version": "f5793ff64e63"
+    },
+    {
+      "date": "2026-12-11",
+      "file": "daily/2026-12-11.json",
+      "version": "125ad195be9b"
+    },
+    {
+      "date": "2026-12-12",
+      "file": "daily/2026-12-12.json",
+      "version": "13b801e74883"
+    },
+    {
+      "date": "2026-12-13",
+      "file": "daily/2026-12-13.json",
+      "version": "670b810300bf"
     }
   ],
-  "weekly": []
+  "weekly": [
+    {
+      "week": "2026-W50",
+      "file": "weekly/2026-W50.json",
+      "version": "dec2e6971923"
+    }
+  ]
 }
