@@ -1,77 +1,11 @@
 {
-  "contentVersion": "2026-12-02T07:35:48Z",
+  "contentVersion": "2026-12-02T18:29:58Z",
   "daily": [
     {
       "date": "2026-12-01",
       "file": "daily/2026-12-01.json",
       "version": "a5922fff8cbe"
-    },
-    {
-      "date": "2026-12-02",
-      "file": "daily/2026-12-02.json",
-      "version": "c26583bdb66b"
-    },
-    {
-      "date": "2026-12-03",
-      "file": "daily/2026-12-03.json",
-      "version": "02d927614294"
-    },
-    {
-      "date": "2026-12-04",
-      "file": "daily/2026-12-04.json",
-      "version": "81e7e7e119c2"
-    },
-    {
-      "date": "2026-12-05",
-      "file": "daily/2026-12-05.json",
-      "version": "ee1375cf3a67"
-    },
-    {
-      "date": "2026-12-06",
-      "file": "daily/2026-12-06.json",
-      "version": "59700b79405a"
-    },
-    {
-      "date": "2026-12-07",
-      "file": "daily/2026-12-07.json",
-      "version": "d1ad1d502a97"
-    },
-    {
-      "date": "2026-12-08",
-      "file": "daily/2026-12-08.json",
-      "version": "67b0a81eb817"
-    },
-    {
-      "date": "2026-12-09",
-      "file": "daily/2026-12-09.json",
-      "version": "de303b0707f8"
-    },
-    {
-      "date": "2026-12-10",
-      "file": "daily/2026-12-10.json",
-      "version": "f5793ff64e63"
-    },
-    {
-      "date": "2026-12-11",
-      "file": "daily/2026-12-11.json",
-      "version": "125ad195be9b"
-    },
-    {
-      "date": "2026-12-12",
-      "file": "daily/2026-12-12.json",
-      "version": "13b801e74883"
-    },
-    {
-      "date": "2026-12-13",
-      "file": "daily/2026-12-13.json",
-      "version": "670b810300bf"
     }
   ],
-  "weekly": [
-    {
-      "week": "2026-W50",
-      "file": "weekly/2026-W50.json",
-      "version": "dec2e6971923"
-    }
-  ]
+  "weekly": []
 }
