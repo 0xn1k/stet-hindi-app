@@ -1,5 +1,5 @@
 {
-  "contentVersion": "2026-12-01T19:23:03Z",
+  "contentVersion": "2026-12-02T07:35:48Z",
   "daily": [
     {
       "date": "2026-12-01",
@@ -7,14 +7,39 @@
       "version": "a5922fff8cbe"
     },
     {
+      "date": "2026-12-02",
+      "file": "daily/2026-12-02.json",
+      "version": "c26583bdb66b"
+    },
+    {
+      "date": "2026-12-03",
+      "file": "daily/2026-12-03.json",
+      "version": "02d927614294"
+    },
+    {
+      "date": "2026-12-04",
+      "file": "daily/2026-12-04.json",
+      "version": "81e7e7e119c2"
+    },
+    {
+      "date": "2026-12-05",
+      "file": "daily/2026-12-05.json",
+      "version": "ee1375cf3a67"
+    },
+    {
+      "date": "2026-12-06",
+      "file": "daily/2026-12-06.json",
+      "version": "59700b79405a"
+    },
+    {
       "date": "2026-12-07",
       "file": "daily/2026-12-07.json",
-      "version": "24a0f8d4bd4e"
+      "version": "d1ad1d502a97"
     },
     {
       "date": "2026-12-08",
       "file": "daily/2026-12-08.json",
-      "version": "8dff43739f40"
+      "version": "67b0a81eb817"
     },
     {
       "date": "2026-12-09",
