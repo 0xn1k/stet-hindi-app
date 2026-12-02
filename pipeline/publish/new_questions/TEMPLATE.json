@@ -1,0 +1,223 @@
+{
+  "_instructions": [
+    "1 file = 1 day's daily quiz. Rename this file to the date, e.g. 2026-12-02.json",
+    "Fill in exactly 20 questions below (daily quiz always needs exactly 20).",
+    "subject_id must be one of: CDP, MATHEMATICS, EVS, HINDI, ENGLISH, SCIENCE, SOCIAL_SCIENCE",
+    "answer must be A, B, C, or D, and must point at a non-empty option.",
+    "question_id must be unique forever -- never reuse an id, even for a correction (edit the",
+    "  text in place instead; same id = same question gets its text/explanation corrected).",
+    "Every REPLACE_ME placeholder below must be replaced -- the converter script refuses to",
+    "  publish any row that still contains REPLACE_ME, so you can't accidentally ship a blank.",
+    "When this file is ready, run:",
+    "  python3 scripts/publish/json_to_daily_csv.py scripts/publish/new_questions/2026-12-02.json",
+    "That validates everything and appends the rows to master-data/daily_quiz.csv (it only",
+    "  appends -- it never touches or reorders rows already in that file).",
+    "Then publish it for real: python3 scripts/publish/publish_daily.py --date 2026-12-02"
+  ],
+  "date": "REPLACE_ME",
+  "subject_id": "REPLACE_ME",
+  "title": "दैनिक क्विज़",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "question_id": "DAILY_REPLACE_ME_Q01",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q02",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q03",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q04",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q05",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q06",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q07",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q08",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q09",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q10",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q11",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q12",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q13",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q14",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q15",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q16",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q17",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q18",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q19",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    },
+    {
+      "question_id": "DAILY_REPLACE_ME_Q20",
+      "question": "REPLACE_ME",
+      "option_a": "REPLACE_ME",
+      "option_b": "REPLACE_ME",
+      "option_c": "REPLACE_ME",
+      "option_d": "REPLACE_ME",
+      "answer": "A",
+      "explanation": "REPLACE_ME"
+    }
+  ]
+}
