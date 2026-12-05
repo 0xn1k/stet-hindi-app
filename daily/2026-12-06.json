@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_06",
+  "date": "2026-12-06",
+  "title": "दैनिक शिक्षक पात्रता क्विज़",
+  "subject_id": "CDP",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "id": "DAILY_2026_12_06_Q01",
+      "q": "निम्नलिखित में से कौन-सा आंतरिक अभिप्रेरणा (Intrinsic Motivation) का उदाहरण है?",
+      "o": [
+        "कक्षा में प्रथम आने पर मिलने वाले पुरस्कार के लिए पढ़ना",
+        "शिक्षक की डाँट से बचने के लिए गृहकार्य पूरा करना",
+        "पहेलियाँ सुलझाने में आनंद आने के कारण गणित के प्रश्न हल करना",
+        "माता-पिता से उपहार पाने के लिए कविता याद करना"
+      ],
+      "a": 2,
+      "e": "आंतरिक अभिप्रेरणा में कार्य इसलिए किया जाता है क्योंकि वह स्वयं आनंद या संतोष देता है; पुरस्कार, उपहार पाना या डाँट से बचना बाह्य अभिप्रेरणा के उदाहरण हैं।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q02",
+      "q": "अब्राहम मास्लो के आवश्यकता-पदानुक्रम (Hierarchy of Needs) में सबसे निचले (आधारभूत) स्तर पर कौन-सी आवश्यकताएँ हैं?",
+      "o": [
+        "शारीरिक (दैहिक) आवश्यकताएँ, जैसे भोजन, पानी और नींद",
+        "सुरक्षा की आवश्यकताएँ",
+        "सम्मान की आवश्यकताएँ",
+        "आत्म-सिद्धि (Self-actualization) की आवश्यकता"
+      ],
+      "a": 0,
+      "e": "मास्लो के पदानुक्रम का आधार शारीरिक आवश्यकताएँ हैं और शिखर पर आत्म-सिद्धि है; इसीलिए भूखा या थका हुआ बच्चा पढ़ाई पर ध्यान नहीं दे पाता।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q03",
+      "q": "कक्षा में बच्चों की सीखने के प्रति अभिप्रेरणा बनाए रखने का सबसे प्रभावी तरीका कौन-सा है?",
+      "o": [
+        "बच्चों की एक-दूसरे से खुलेआम तुलना करना",
+        "अधिगम-कार्यों को बच्चों के जीवन से जोड़ना और चुनौतीपूर्ण किंतु प्राप्त करने योग्य लक्ष्य देना",
+        "गलत उत्तर देने वाले बच्चों को दंडित करना",
+        "केवल परीक्षा में आने वाले प्रश्नों का अभ्यास कराना"
+      ],
+      "a": 1,
+      "e": "जब कार्य बच्चों के अनुभवों से जुड़े हों और उनके सामर्थ्य के अनुरूप चुनौती दें, तो उनकी रुचि और जिज्ञासा जागती है; तुलना और दंड अभिप्रेरणा को घटाते हैं।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q04",
+      "q": "गणित की इकाई-परीक्षा में कम अंक आने पर सोहन सोचता है, \"मैंने इस बार पर्याप्त अभ्यास नहीं किया था।\" अपनी असफलता का कारण प्रयास की कमी को मानने वाली इस सोच का सबसे संभावित परिणाम क्या होगा?",
+      "o": [
+        "वह मान लेगा कि गणित उसके बस की बात नहीं है",
+        "वह मानेगा कि परीक्षा में सफलता केवल भाग्य पर निर्भर करती है",
+        "वह कठिन प्रश्नों से बचने लगेगा",
+        "वह अगली बार अधिक प्रयास करने के लिए प्रेरित होगा"
+      ],
+      "a": 3,
+      "e": "प्रयास एक आंतरिक और नियंत्रणीय कारण है; जो बच्चा असफलता को प्रयास की कमी से जोड़ता है, वह मानता है कि अधिक मेहनत से परिणाम बदल सकता है, इसलिए उसकी अभिप्रेरणा बनी रहती है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q05",
+      "q": "निम्नलिखित में से कौन-सा अधिगम को प्रभावित करने वाला पर्यावरणीय (बाह्य) कारक है?",
+      "o": [
+        "बच्चे की बुद्धि",
+        "बच्चे की रुचि और अभिवृत्ति",
+        "कक्षा में प्रकाश, वायु-संचार और बैठने की व्यवस्था",
+        "बच्चे की परिपक्वता का स्तर"
+      ],
+      "a": 2,
+      "e": "बुद्धि, रुचि और परिपक्वता शिक्षार्थी से जुड़े (आंतरिक) कारक हैं, जबकि कक्षा का भौतिक वातावरण एक बाह्य, पर्यावरणीय कारक है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q06",
+      "q": "किसी पाठ को लंबे समय तक याद रखने (धारण) के लिए कौन-सा अभ्यास अधिक प्रभावी माना जाता है?",
+      "o": [
+        "एक ही बैठक में बिना विराम के लगातार लंबा अभ्यास (समूहित अभ्यास)",
+        "बीच-बीच में अंतराल देकर कई छोटी बैठकों में अभ्यास (वितरित अभ्यास)",
+        "अर्थ समझे बिना केवल शब्दशः रटना",
+        "पाठ को केवल एक बार ध्यान से पढ़ लेना"
+      ],
+      "a": 1,
+      "e": "वितरित अभ्यास में थकान कम होती है और बार-बार पुनःस्मरण का अवसर मिलता है, इसलिए यह समूहित अभ्यास की तुलना में बेहतर दीर्घकालीन धारण देता है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q07",
+      "q": "तीन वर्ष के बच्चे को कलम पकड़कर सुंदर लिखावट सिखाने का प्रयास प्रायः असफल रहता है, क्योंकि उसके हाथ की सूक्ष्म माँसपेशियाँ अभी पर्याप्त विकसित नहीं हुई होतीं। यह उदाहरण अधिगम में किस कारक के महत्व को दर्शाता है?",
+      "o": [
+        "अनुकरण",
+        "पुनर्बलन",
+        "दंड",
+        "परिपक्वता"
+      ],
+      "a": 3,
+      "e": "कोई कौशल तभी सीखा जा सकता है जब बच्चा उसके लिए शारीरिक और मानसिक रूप से परिपक्व (तत्पर) हो; सूक्ष्म गामक कौशल विकसित हुए बिना सुंदर लिखावट संभव नहीं है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q08",
+      "q": "साइकिल चलाना जानने वाला बच्चा स्कूटर पर संतुलन बनाना जल्दी सीख लेता है। यह किसका उदाहरण है?",
+      "o": [
+        "धनात्मक अधिगम-अंतरण (Positive Transfer of Learning)",
+        "ऋणात्मक अधिगम-अंतरण (Negative Transfer of Learning)",
+        "शून्य अधिगम-अंतरण (Zero Transfer)",
+        "विलोपन (Extinction)"
+      ],
+      "a": 0,
+      "e": "जब पहले सीखा गया कौशल नया कौशल सीखने में सहायता करता है, तो उसे धनात्मक अधिगम-अंतरण कहते हैं; पूर्व-अनुभव अधिगम को प्रभावित करने वाला एक महत्त्वपूर्ण कारक है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q09",
+      "q": "थॉर्नडाइक के 'प्रभाव का नियम' (Law of Effect) के अनुसार—",
+      "o": [
+        "जिन अनुक्रियाओं के बाद संतोषजनक परिणाम मिलते हैं, उनके दोहराए जाने की संभावना बढ़ जाती है",
+        "सीखना परिस्थिति के सभी अंगों के आपसी संबंध की अचानक सूझ से होता है",
+        "तटस्थ उद्दीपक को स्वाभाविक उद्दीपक के साथ बार-बार प्रस्तुत करने पर वह भी अनुक्रिया उत्पन्न करने लगता है",
+        "बच्चे दूसरों के व्यवहार का अवलोकन करके सीखते हैं"
+      ],
+      "a": 0,
+      "e": "थॉर्नडाइक ने पहेली-बक्से में बिल्ली पर किए प्रयोगों के आधार पर बताया कि संतोष देने वाली अनुक्रियाएँ सुदृढ़ होती हैं; अन्य विकल्प क्रमशः कोहलर, पावलोव और बंडूरा से संबंधित हैं।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q10",
+      "q": "पावलोव के प्रयोग में अनुबंधन स्थापित हो जाने के बाद घंटी की ध्वनि को क्या कहा जाता है?",
+      "o": [
+        "अनानुबंधित उद्दीपक (UCS)",
+        "अनुबंधित उद्दीपक (CS)",
+        "अनानुबंधित अनुक्रिया (UCR)",
+        "अनुबंधित अनुक्रिया (CR)"
+      ],
+      "a": 1,
+      "e": "भोजन अनानुबंधित उद्दीपक है; घंटी पहले तटस्थ होती है, पर भोजन के साथ बार-बार जोड़े जाने के बाद वह अकेले ही लार-स्राव उत्पन्न करने लगती है, इसलिए वह अनुबंधित उद्दीपक कहलाती है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q11",
+      "q": "स्किनर के क्रियाप्रसूत अनुबंधन (Operant Conditioning) में किसी अप्रिय उद्दीपक को हटाकर वांछित व्यवहार की आवृत्ति बढ़ाना कहलाता है—",
+      "o": [
+        "धनात्मक पुनर्बलन",
+        "दंड",
+        "विलोपन",
+        "ऋणात्मक पुनर्बलन"
+      ],
+      "a": 3,
+      "e": "ऋणात्मक पुनर्बलन में अप्रिय उद्दीपक हटाया जाता है जिससे वांछित व्यवहार बढ़ता है (जैसे समय पर कार्य पूरा करने पर अतिरिक्त अभ्यास-कार्य से छूट देना); दंड का उद्देश्य व्यवहार को घटाना होता है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q12",
+      "q": "अल्बर्ट बंडूरा के अनुसार प्रतिरूपण (Modelling) द्वारा अधिगम की प्रक्रिया के चरणों का सही क्रम है—",
+      "o": [
+        "धारण → अवधान → अभिप्रेरणा → पुनरुत्पादन",
+        "अभिप्रेरणा → अवधान → पुनरुत्पादन → धारण",
+        "अवधान → धारण → पुनरुत्पादन → अभिप्रेरणा",
+        "अवधान → पुनरुत्पादन → धारण → अभिप्रेरणा"
+      ],
+      "a": 2,
+      "e": "बच्चा पहले मॉडल के व्यवहार पर ध्यान देता है, फिर उसे स्मृति में धारण करता है, फिर स्वयं करके दिखाता है, और अभिप्रेरणा (पुनर्बलन) मिलने पर उस व्यवहार को दोहराता है।"
+    },
+    {
+      "id": "DAILY_2026_12_06_Q13",
+      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nWhy does the grandmother water the neem sapling?",
+      "o": [
+        "Because she wants shade for herself very soon",
+        "Because she wants people in the future to enjoy its shade",
+        "Because the neighbours asked her to look after it",
+        "Because she wants to sell its leaves"
+      ],
+      "a": 1,
+      "e": "She says she is not planting it for herself and that children not yet born will sit under it one day, so she is planting for future generations."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q14",
+      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nThe word 'sapling' in the passage means:",
+      "o": [
+        "a young tree",
+        "a dry branch",
+        "a fallen leaf",
+        "a large garden"
+      ],
+      "a": 0,
+      "e": "A sapling is a young tree; the passage confirms this by saying it will take years to give any shade."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q15",
+      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nWhat does the last sentence suggest about Meena?",
+      "o": [
+        "She wants to change her school.",
+        "She feels the neighbours were right.",
+        "She dislikes hot afternoons.",
+        "She now values what earlier generations did for others."
+      ],
+      "a": 3,
+      "e": "Thinking about the people who planted the old banyan, whose shade she now enjoys, shows she has come to understand and value her grandmother's idea of planting for others."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q16",
+      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nWhich of the following is the most suitable title for the passage?",
+      "o": [
+        "The Angry Neighbours",
+        "Meena's New School",
+        "Planting for Tomorrow",
+        "How to Water a Garden"
+      ],
+      "a": 2,
+      "e": "The passage is about planting a tree for the benefit of future generations, which 'Planting for Tomorrow' captures best."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q17",
+      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhat happens to the kite when its string is cut?",
+      "o": [
+        "It flies even higher.",
+        "It floats away to a far land.",
+        "It stays still in the sky.",
+        "It falls to the ground."
+      ],
+      "a": 3,
+      "e": "The poem says that when the string is cut the kite 'tumbles down' and lies 'on the dusty ground'."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q18",
+      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhen the kite falls, the poet compares it to:",
+      "o": [
+        "a falling leaf",
+        "a broken bird",
+        "a dark cloud",
+        "a paper boat"
+      ],
+      "a": 1,
+      "e": "The fallen kite is described as 'A broken bird on the dusty ground'."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q19",
+      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhat is the central message of the poem?",
+      "o": [
+        "Kites should be flown only on windy days.",
+        "We should break free from every tie in life.",
+        "The bonds that seem to limit us often support and guide us.",
+        "Strong winds are dangerous for children."
+      ],
+      "a": 2,
+      "e": "The last two lines say that the ties which seem to hold us back are often what keep us on track, just as the string lets the kite fly."
+    },
+    {
+      "id": "DAILY_2026_12_06_Q20",
+      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhich pair of words from the poem rhyme with each other?",
+      "o": [
+        "thin – in",
+        "high – wind",
+        "string – cut",
+        "climbs – leans"
+      ],
+      "a": 0,
+      "e": "'Thin' and 'in' end the first two lines with the same sound, so they rhyme; the other pairs do not."
+    }
+  ]
+}
