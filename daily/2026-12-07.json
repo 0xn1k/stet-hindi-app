@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_07",
+  "date": "2026-12-07",
+  "title": "दैनिक शिक्षक पात्रता क्विज़",
+  "subject_id": "ENGLISH",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "id": "DAILY_2026_12_07_Q01",
+      "q": "According to Stephen Krashen, language 'acquisition' differs from language 'learning' because acquisition is:",
+      "o": [
+        "a conscious process that focuses on knowing the rules of the language",
+        "a subconscious process that results from meaningful communication",
+        "possible only through formal classroom instruction",
+        "based mainly on drills and immediate error correction"
+      ],
+      "a": 1,
+      "e": "Krashen describes acquisition as subconscious 'picking up' of language through meaningful interaction, whereas learning is conscious knowledge of rules gained through formal instruction."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q02",
+      "q": "A teacher selects stories that are slightly above her learners' present level but which they can still understand with the help of pictures and context. This practice is based on:",
+      "o": [
+        "Krashen's Input Hypothesis (i + 1)",
+        "Skinner's theory of operant conditioning",
+        "Piaget's stage of formal operations",
+        "the Grammar-Translation Method"
+      ],
+      "a": 0,
+      "e": "Krashen's Input Hypothesis states that we acquire language when we understand input that is a little beyond our current level (i + 1), supported by context."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q03",
+      "q": "According to Krashen's Affective Filter Hypothesis, which classroom condition is most likely to block language acquisition?",
+      "o": [
+        "Low anxiety and a friendly atmosphere",
+        "Plenty of meaningful and interesting input",
+        "High anxiety and fear of being laughed at for mistakes",
+        "Strong motivation and self-confidence"
+      ],
+      "a": 2,
+      "e": "High anxiety, low motivation and low self-confidence raise the 'affective filter', which prevents comprehensible input from being acquired."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q04",
+      "q": "Noam Chomsky argued that every child is born with an innate ability to acquire language. He called this inborn mechanism the:",
+      "o": [
+        "Zone of Proximal Development",
+        "Schema",
+        "Scaffolding",
+        "Language Acquisition Device (LAD)"
+      ],
+      "a": 3,
+      "e": "Chomsky proposed the Language Acquisition Device, an innate capacity that allows children to work out the rules of the language around them; ZPD and scaffolding are associated with Vygotsky's ideas."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q05",
+      "q": "In which order are the four language skills generally developed when a child learns a language naturally?",
+      "o": [
+        "Reading, Writing, Listening, Speaking",
+        "Speaking, Listening, Writing, Reading",
+        "Listening, Speaking, Reading, Writing",
+        "Writing, Reading, Speaking, Listening"
+      ],
+      "a": 2,
+      "e": "Children first listen and understand, then speak, and only later learn to read and write; this natural sequence is often called LSRW."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q06",
+      "q": "According to the National Curriculum Framework (NCF) 2005, the presence of many languages in an Indian classroom should be treated as:",
+      "o": [
+        "a problem that is solved by allowing only English in class",
+        "a hindrance to fair assessment of learners",
+        "something unrelated to the learning of English",
+        "a resource that the teacher can use for language learning"
+      ],
+      "a": 3,
+      "e": "NCF 2005 views multilingualism as a resource and recommends that children's home languages be used to support learning, including the learning of English."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q07",
+      "q": "A teacher begins a lesson on 'Seasons' by asking learners what they like to do on a rainy day. Which principle of language teaching is she following?",
+      "o": [
+        "From known to unknown",
+        "From abstract to concrete",
+        "From complex to simple",
+        "From rules to examples"
+      ],
+      "a": 0,
+      "e": "By starting from the learners' own experiences (the known) she builds a bridge to new language and content (the unknown)."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q08",
+      "q": "A child says, 'I goed to the market yesterday.' A language teacher should understand that this error shows the child:",
+      "o": [
+        "has not learnt anything about English",
+        "is over-generalising the past tense rule, which is a natural stage in learning",
+        "should be stopped and punished so the error does not become a habit",
+        "is simply copying what adults around him say"
+      ],
+      "a": 1,
+      "e": "Adding '-ed' to 'go' shows the child has formed the regular past-tense rule and is applying it too widely; such errors are a sign of learning, not failure."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q09",
+      "q": "Listening is considered an active process because the listener:",
+      "o": [
+        "only receives sounds without any mental effort",
+        "has to repeat every word that is heard",
+        "constructs meaning by interpreting what is heard with the help of context and prior knowledge",
+        "does not need to pay attention to the speaker"
+      ],
+      "a": 2,
+      "e": "A good listener actively processes sounds, uses context and background knowledge, and predicts and interprets in order to make meaning."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q10",
+      "q": "Which of the following pairs consists of productive skills of language?",
+      "o": [
+        "Listening and Reading",
+        "Listening and Speaking",
+        "Reading and Writing",
+        "Speaking and Writing"
+      ],
+      "a": 3,
+      "e": "Speaking and writing are productive skills because the learner produces language; listening and reading are receptive skills."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q11",
+      "q": "Which activity will best help Class 3 learners develop their speaking skills in English?",
+      "o": [
+        "Role play of a shopping scene in pairs",
+        "Copying sentences from the blackboard",
+        "Silent reading of a lesson",
+        "Writing answers to questions in the notebook"
+      ],
+      "a": 0,
+      "e": "Role play gives every learner a meaningful situation and a reason to speak; the other activities involve writing or reading, not speaking."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q12",
+      "q": "Learners listen to a railway station announcement only to find out the platform number of their train. This type of listening is:",
+      "o": [
+        "listening for gist",
+        "listening for specific information",
+        "extensive listening",
+        "appreciative listening"
+      ],
+      "a": 1,
+      "e": "When the listener attends only to a particular detail (here, the platform number) and ignores the rest, it is listening for specific information."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q13",
+      "q": "A child says, 'I want some water.' According to M.A.K. Halliday, this utterance mainly serves the ______ function of language.",
+      "o": [
+        "instrumental",
+        "regulatory",
+        "heuristic",
+        "imaginative"
+      ],
+      "a": 0,
+      "e": "Halliday's instrumental function is the 'I want' function, where language is used to get needs satisfied."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q14",
+      "q": "A young child keeps asking, 'Why is the sky blue? Why do birds fly?' According to Halliday, the child is using the ______ function of language.",
+      "o": [
+        "interactional",
+        "personal",
+        "heuristic",
+        "regulatory"
+      ],
+      "a": 2,
+      "e": "The heuristic function ('tell me why') is the use of language to explore, ask questions and learn about the world."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q15",
+      "q": "According to Lev Vygotsky, the 'private speech' of young children (talking aloud to themselves while working) is important because it:",
+      "o": [
+        "shows that children are egocentric and should be discouraged",
+        "is a sign of a speech disorder",
+        "is meant only to attract the attention of adults",
+        "helps children guide and regulate their own thinking and actions"
+      ],
+      "a": 3,
+      "e": "Vygotsky saw private speech as a tool of thought that children use for self-guidance; it later becomes inner speech."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q16",
+      "q": "The idea of 'Language Across the Curriculum' emphasises that:",
+      "o": [
+        "language is learnt only during the language period",
+        "every subject class is also a place for language development, because language is the medium of learning in all subjects",
+        "English must be the medium of instruction for all subjects",
+        "grammar rules should be taught in every subject period"
+      ],
+      "a": 1,
+      "e": "Language Across the Curriculum recognises that learners use and develop language while learning every subject, so all teachers share responsibility for language growth."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q17",
+      "q": "In the inductive method of teaching grammar, the teacher:",
+      "o": [
+        "states the rule first and then gives examples",
+        "asks learners to memorise the definitions of grammatical terms",
+        "presents several examples and helps learners discover the rule themselves",
+        "translates English sentences into the mother tongue"
+      ],
+      "a": 2,
+      "e": "The inductive method moves from examples to the rule, so learners work out the rule; the deductive method gives the rule first."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q18",
+      "q": "At the primary level, grammar is best taught:",
+      "o": [
+        "in context, through the meaningful use of language",
+        "by making learners memorise rules and definitions",
+        "through isolated drills unrelated to any text",
+        "before children are allowed to speak or write"
+      ],
+      "a": 0,
+      "e": "Grammar learnt in context while using language for real purposes is understood and retained better than rules memorised in isolation."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q19",
+      "q": "Grammar that describes how people actually use a language, without judging their usage as 'correct' or 'incorrect', is called:",
+      "o": [
+        "prescriptive grammar",
+        "traditional grammar",
+        "pedagogic grammar",
+        "descriptive grammar"
+      ],
+      "a": 3,
+      "e": "Descriptive grammar records actual usage, whereas prescriptive (traditional) grammar lays down rules about how people should use the language."
+    },
+    {
+      "id": "DAILY_2026_12_07_Q20",
+      "q": "The concept of 'communicative competence', which includes knowing how to use language appropriately in social situations and not merely knowing grammatical rules, was introduced by:",
+      "o": [
+        "Noam Chomsky",
+        "Dell Hymes",
+        "B.F. Skinner",
+        "Jean Piaget"
+      ],
+      "a": 1,
+      "e": "Dell Hymes proposed communicative competence as a response to Chomsky's narrower idea of grammatical competence, stressing appropriate use of language in context."
+    }
+  ]
+}
