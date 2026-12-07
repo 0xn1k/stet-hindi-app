@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_08",
+  "date": "2026-12-08",
+  "title": "दैनिक शिक्षक पात्रता क्विज़",
+  "subject_id": "ENGLISH",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "id": "DAILY_2026_12_08_Q01",
+      "q": "In a Class 4 English lesson, learners are encouraged to use all the languages they know — moving between their home language and English — to discuss and make sense of a story. This practice is known as:",
+      "o": [
+        "immersion",
+        "translanguaging",
+        "the grammar-translation method",
+        "language shift"
+      ],
+      "a": 1,
+      "e": "Translanguaging lets multilingual learners draw on their whole language repertoire to make meaning, treating home languages as a support for learning English."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q02",
+      "q": "A learner with low vision is part of an inclusive English classroom. Which of the following is the most appropriate way to support her?",
+      "o": [
+        "Seat her at the back of the class and exempt her from reading tasks",
+        "Ask her only to listen while other learners take part in activities",
+        "Provide audio texts, large-print or tactile materials and plenty of chances for oral participation",
+        "Give her extra grammar exercises in place of reading activities"
+      ],
+      "a": 2,
+      "e": "Inclusive teaching adapts materials and modes (audio, large print, tactile, oral) so the learner takes part fully, instead of excluding her from tasks."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q03",
+      "q": "A teacher gives the same story to the whole class but sets different tasks: some learners arrange picture cards in sequence, some answer questions, and others write a new ending. The teacher is using:",
+      "o": [
+        "differentiated instruction",
+        "rote learning",
+        "streaming learners into separate classes",
+        "summative assessment"
+      ],
+      "a": 0,
+      "e": "Differentiated instruction offers varied tasks on the same content so that learners with different levels and learning styles can all participate meaningfully."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q04",
+      "q": "A first-generation learner hardly ever speaks in English class and looks anxious when asked a question. What should the teacher do first?",
+      "o": [
+        "Call on her repeatedly in front of the class so that she gets used to speaking",
+        "Correct every error she makes immediately so that she learns faster",
+        "Give her extra written grammar homework every day",
+        "Create a non-threatening atmosphere and involve her in pair and small-group work"
+      ],
+      "a": 3,
+      "e": "A supportive, low-anxiety environment and pair/group work give a hesitant learner safe chances to speak before she faces the whole class."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q05",
+      "q": "A Class 3 learner of average intelligence speaks fluently but reads very slowly, struggles to decode words and often confuses letters such as 'b' and 'd'. The learner is most likely showing signs of:",
+      "o": [
+        "dysgraphia",
+        "dyscalculia",
+        "dyslexia",
+        "dyspraxia"
+      ],
+      "a": 2,
+      "e": "Dyslexia is a specific learning difficulty that mainly affects reading — decoding, word recognition and spelling — and is not related to intelligence."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q06",
+      "q": "A learner understands a story well and can retell it orally, but his handwriting is hard to read, letters are badly formed and spacing between words is uneven. This difficulty is known as:",
+      "o": [
+        "dysgraphia",
+        "dyslexia",
+        "aphasia",
+        "dyscalculia"
+      ],
+      "a": 0,
+      "e": "Dysgraphia is a learning difficulty related to writing, seen in poor handwriting, letter formation, spacing and putting thoughts down on paper."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q07",
+      "q": "In error analysis, a 'mistake' is different from an 'error' because a mistake:",
+      "o": [
+        "is made only by beginners",
+        "shows that the learner does not know the rule",
+        "can never be corrected by the learner",
+        "is a slip in performance that the learner can correct on their own"
+      ],
+      "a": 3,
+      "e": "S. P. Corder distinguished mistakes (performance slips the learner can self-correct) from errors, which reflect a gap in the learner's knowledge of the language."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q08",
+      "q": "Many learners whose first language is Hindi pronounce the English words 'vest' and 'west' in the same way. This is most likely due to:",
+      "o": [
+        "overgeneralisation of a grammar rule",
+        "interference from the first language",
+        "lack of interest in learning English",
+        "a speech disorder such as stuttering"
+      ],
+      "a": 1,
+      "e": "Hindi does not separate the sounds /v/ and /w/ as two distinct sounds, so learners transfer their mother-tongue sound system to English (negative transfer)."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q09",
+      "q": "Reading a newspaper article quickly just to get its general idea or gist is called:",
+      "o": [
+        "scanning",
+        "intensive reading",
+        "skimming",
+        "loud reading"
+      ],
+      "a": 2,
+      "e": "Skimming is quick reading for the main idea; scanning, by contrast, is searching a text for a particular piece of information."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q10",
+      "q": "An approach to teaching writing that focuses on stages such as brainstorming, drafting, revising and editing is called the:",
+      "o": [
+        "product approach",
+        "controlled writing approach",
+        "grammar-translation approach",
+        "process approach"
+      ],
+      "a": 3,
+      "e": "The process approach treats writing as a series of stages and values the learner's drafts and revisions, not only the final product."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q11",
+      "q": "Which of the following is a pre-reading activity?",
+      "o": [
+        "Looking at the title and pictures and predicting what the story will be about",
+        "Answering comprehension questions on the story",
+        "Writing a summary of the story",
+        "Writing a letter to a character from the story"
+      ],
+      "a": 0,
+      "e": "Pre-reading activities such as prediction activate learners' background knowledge and build interest before they read; the other tasks come after reading."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q12",
+      "q": "The 'Whole Language' approach to teaching reading emphasises:",
+      "o": [
+        "learning the names of all the letters before reading any text",
+        "making meaning from meaningful, authentic texts in context",
+        "drilling phonics rules in isolation",
+        "reading aloud word by word with correct pronunciation"
+      ],
+      "a": 1,
+      "e": "The Whole Language approach treats reading as meaning-making and exposes children to real, meaningful texts rather than isolated drills of letters and sounds."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q13",
+      "q": "Asking learners to retell a story in their own words mainly helps the teacher assess their:",
+      "o": [
+        "memorisation of the text",
+        "spelling ability",
+        "handwriting",
+        "comprehension of the story"
+      ],
+      "a": 3,
+      "e": "Retelling in their own words shows whether learners have understood the events and ideas, not just memorised the sentences."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q14",
+      "q": "A purposeful collection of a learner's written work over a term — including drafts, final pieces and self-reflections — that shows the learner's progress is called a:",
+      "o": [
+        "checklist",
+        "portfolio",
+        "rating scale",
+        "anecdotal record"
+      ],
+      "a": 1,
+      "e": "A portfolio collects samples of a learner's work over time, giving evidence of growth and supporting continuous assessment."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q15",
+      "q": "Learners read a story in which Ravi gives his umbrella to an old man and then walks home in the rain. Which question requires them to go beyond the literal information in the text?",
+      "o": [
+        "What did Ravi give the old man?",
+        "How did Ravi get home?",
+        "What kind of person do you think Ravi is? Why?",
+        "What was the weather like in the story?"
+      ],
+      "a": 2,
+      "e": "Judging Ravi's character requires learners to infer from his actions; the other questions can be answered directly from the text."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q16",
+      "q": "A test given to find out the specific areas in which learners are having difficulty in English, so that remedial teaching can be planned, is a/an:",
+      "o": [
+        "diagnostic test",
+        "achievement test",
+        "aptitude test",
+        "proficiency test"
+      ],
+      "a": 0,
+      "e": "A diagnostic test identifies learners' specific weaknesses so that the teacher can plan remedial instruction."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q17",
+      "q": "Real objects such as fruits, coins and clothes that a teacher brings into class to teach vocabulary are called:",
+      "o": [
+        "flashcards",
+        "realia",
+        "worksheets",
+        "flannel boards"
+      ],
+      "a": 1,
+      "e": "Realia are real-life objects used as teaching aids; they make the meaning of new words concrete and memorable."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q18",
+      "q": "Which of the following is an example of authentic material for teaching English?",
+      "o": [
+        "A grammar exercise from the English textbook",
+        "A graded reader written for language learners",
+        "A bus timetable taken from the local bus stand",
+        "A worksheet prepared by the teacher"
+      ],
+      "a": 2,
+      "e": "Authentic materials are real-world texts not made for language teaching, such as timetables, menus and newspapers."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q19",
+      "q": "'Big Books' are used in the early primary classes mainly for:",
+      "o": [
+        "testing the spelling of individual learners",
+        "practising the use of a dictionary",
+        "silent reading by advanced learners",
+        "shared reading, where the whole class can see the print and pictures as the teacher reads"
+      ],
+      "a": 3,
+      "e": "Big Books have large print and pictures so that a whole group can follow along during shared reading, building print awareness and interest in reading."
+    },
+    {
+      "id": "DAILY_2026_12_08_Q20",
+      "q": "According to the National Curriculum Framework (NCF) 2005, the textbook in a language classroom should be treated as:",
+      "o": [
+        "only one of many resources, used along with materials from the learners' surroundings",
+        "the only source of knowledge, to be covered page by page",
+        "a book whose answers learners should memorise for examinations",
+        "a replacement for the teacher in the classroom"
+      ],
+      "a": 0,
+      "e": "NCF 2005 asks teachers to move beyond textbook-centred teaching and use a variety of resources, including those from children's own environment."
+    }
+  ]
+}
