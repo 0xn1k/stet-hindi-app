@@ -1,0 +1,249 @@
+{
+  "quiz_id": "DAILY_2026_12_09",
+  "date": "2026-12-09",
+  "title": "दैनिक शिक्षक पात्रता क्विज़",
+  "subject_id": "ENGLISH",
+  "duration_minutes": 10,
+  "questions": [
+    {
+      "id": "DAILY_2026_12_09_Q01",
+      "q": "Remedial teaching in a language classroom is primarily meant to:",
+      "o": [
+        "give the same extra homework to every learner in the class",
+        "identify specific learning difficulties of learners and address them through targeted instruction",
+        "rank learners according to their marks in the term examination",
+        "repeat the same lesson in exactly the same way for the whole class"
+      ],
+      "a": 1,
+      "e": "Remedial teaching follows diagnosis: it targets the particular gaps or errors a learner has, using methods suited to that learner."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q02",
+      "q": "Before planning remedial instruction in English, a teacher should first:",
+      "o": [
+        "conduct a diagnostic assessment to find out the learners' specific errors and gaps",
+        "hold a summative examination and declare the results",
+        "assign grades to all learners",
+        "choose a new, more difficult textbook"
+      ],
+      "a": 0,
+      "e": "Remedial work must be based on diagnosis; a diagnostic assessment reveals exactly where and why learners are struggling."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q03",
+      "q": "A Class 3 learner often confuses the letters 'b' and 'd' while reading and writing. The most appropriate remedial strategy is to:",
+      "o": [
+        "make the learner copy both letters a hundred times as a punishment",
+        "move the learner on to longer texts so that the problem disappears with time",
+        "use multisensory activities such as tracing the letters in sand and with letter cards, along with picture-word associations",
+        "tell the learner's parents that the child cannot learn to read"
+      ],
+      "a": 2,
+      "e": "Multisensory (see–say–touch–trace) activities help learners form clear mental images of confusable letters; punishment or ignoring the problem does not."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q04",
+      "q": "Remedial teaching is likely to be most effective when it is:",
+      "o": [
+        "conducted only a week before the final examination",
+        "delivered to the whole class at one uniform pace",
+        "focused on memorising model answers",
+        "organised for small groups or individuals, according to each learner's needs and pace"
+      ],
+      "a": 3,
+      "e": "Remedial help works best when it is individualised or in small groups, so the teacher can address each learner's particular difficulty at a suitable pace."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q05",
+      "q": "Identify the part of speech of the word 'beautifully' in the sentence: 'She sings beautifully.'",
+      "o": [
+        "Adjective",
+        "Noun",
+        "Verb",
+        "Adverb"
+      ],
+      "a": 3,
+      "e": "'Beautifully' modifies the verb 'sings', telling us how she sings, so it is an adverb (of manner)."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q06",
+      "q": "In the sentence 'The jury gave its verdict after a long discussion', the word 'jury' is a/an:",
+      "o": [
+        "collective noun",
+        "abstract noun",
+        "proper noun",
+        "material noun"
+      ],
+      "a": 0,
+      "e": "'Jury' names a group of persons considered as one body, so it is a collective noun."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q07",
+      "q": "In the sentence 'Who is knocking at the door?', the word 'Who' is a/an:",
+      "o": [
+        "relative pronoun",
+        "interrogative pronoun",
+        "demonstrative pronoun",
+        "reflexive pronoun"
+      ],
+      "a": 1,
+      "e": "'Who' is used here to ask a question and stands for the unknown person, so it is an interrogative pronoun."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q08",
+      "q": "In the sentence 'The earth moves round the sun', the word 'round' is a/an:",
+      "o": [
+        "noun",
+        "adjective",
+        "preposition",
+        "verb"
+      ],
+      "a": 2,
+      "e": "Here 'round' is followed by the object 'the sun' and shows its relation to the verb 'moves', so it is a preposition."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q09",
+      "q": "Choose the correct option to fill in the blank: 'She ______ in Delhi since 2015.'",
+      "o": [
+        "is living",
+        "lived",
+        "has been living",
+        "was living"
+      ],
+      "a": 2,
+      "e": "An action that began in the past and is still continuing, with 'since' + point of time, takes the present perfect continuous: 'has been living'."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q10",
+      "q": "Choose the correct option to fill in the blank: 'By the time we reached the station, the train ______.'",
+      "o": [
+        "has left",
+        "leaves",
+        "left",
+        "had left"
+      ],
+      "a": 3,
+      "e": "Of two past actions, the one completed earlier takes the past perfect; the train left before we reached, so 'had left' is correct."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q11",
+      "q": "Identify the tense of the verb in the sentence: 'They will have finished the project by next Monday.'",
+      "o": [
+        "Future perfect",
+        "Future continuous",
+        "Future perfect continuous",
+        "Simple future"
+      ],
+      "a": 0,
+      "e": "'Will have + past participle' (will have finished) shows an action that will be completed before a point in the future: the future perfect tense."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q12",
+      "q": "Choose the correct option to fill in the blank: 'Look! The children ______ in the rain.'",
+      "o": [
+        "play",
+        "are playing",
+        "played",
+        "have played"
+      ],
+      "a": 1,
+      "e": "'Look!' shows the action is happening at the moment of speaking, so the present continuous 'are playing' is required."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q13",
+      "q": "Choose the sentence in which the article is used correctly.",
+      "o": [
+        "He is a honest man.",
+        "She teaches at an university.",
+        "I saw a elephant in the zoo.",
+        "He waited for an hour at the bus stop."
+      ],
+      "a": 3,
+      "e": "'Hour' begins with a vowel sound (the 'h' is silent), so 'an hour' is correct; 'honest' needs 'an', while 'university' (/ju:/ sound) needs 'a' and 'elephant' needs 'an'."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q14",
+      "q": "Choose the correct option to fill in the blank: '______ sun rises in the east.'",
+      "o": [
+        "The",
+        "A",
+        "An",
+        "No article"
+      ],
+      "a": 0,
+      "e": "The definite article 'the' is used before things that are unique, such as the sun, the moon and the earth."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q15",
+      "q": "Choose the correct preposition to fill in the blank: 'He has been ill ______ Monday.'",
+      "o": [
+        "for",
+        "since",
+        "from",
+        "by"
+      ],
+      "a": 1,
+      "e": "With the perfect tense, 'since' is used before a point of time (Monday), while 'for' is used before a period of time (e.g. three days)."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q16",
+      "q": "Choose the correct preposition to fill in the blank: 'He was accused ______ theft.'",
+      "o": [
+        "for",
+        "with",
+        "of",
+        "about"
+      ],
+      "a": 2,
+      "e": "The verb 'accuse' takes the preposition 'of' (accused of theft); 'with' goes with 'charged' (charged with theft)."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q17",
+      "q": "Choose the correct passive form of: 'She writes a letter.'",
+      "o": [
+        "A letter is written by her.",
+        "A letter was written by her.",
+        "A letter is being written by her.",
+        "A letter has been written by her."
+      ],
+      "a": 0,
+      "e": "The active sentence is in the simple present, so the passive uses 'is/are + past participle': 'A letter is written by her.'"
+    },
+    {
+      "id": "DAILY_2026_12_09_Q18",
+      "q": "Choose the correct passive form of: 'Who taught you English?'",
+      "o": [
+        "Who was taught English by you?",
+        "By whom were you taught English?",
+        "By whom you were taught English?",
+        "Whom was English taught?"
+      ],
+      "a": 1,
+      "e": "In the passive, 'Who' becomes 'By whom', and the question keeps the auxiliary before the subject: 'By whom were you taught English?'"
+    },
+    {
+      "id": "DAILY_2026_12_09_Q19",
+      "q": "Choose the correct indirect speech of: He said, \"I am tired.\"",
+      "o": [
+        "He told that he was tired.",
+        "He said that I was tired.",
+        "He said that he was tired.",
+        "He said that he had been tired."
+      ],
+      "a": 2,
+      "e": "With a past reporting verb, 'I' changes to 'he' and 'am' changes to 'was'; 'told' cannot be used without an object (told me/him)."
+    },
+    {
+      "id": "DAILY_2026_12_09_Q20",
+      "q": "Choose the correct indirect speech of: The teacher said to the students, \"Do not make a noise.\"",
+      "o": [
+        "The teacher said to the students that do not make a noise.",
+        "The teacher told the students that they do not make a noise.",
+        "The teacher asked the students to not making a noise.",
+        "The teacher told the students not to make a noise."
+      ],
+      "a": 3,
+      "e": "A negative command is reported with a verb like 'told/ordered' + object + 'not to' + base form of the verb: 'told the students not to make a noise.'"
+    }
+  ]
+}
