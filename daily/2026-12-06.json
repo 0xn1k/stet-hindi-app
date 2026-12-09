@@ -151,99 +151,99 @@
     },
     {
       "id": "DAILY_2026_12_06_Q13",
-      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nWhy does the grandmother water the neem sapling?",
+      "q": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nगाँव के किनारे एक पुराना बरगद का पेड़ था। गर्मियों की दोपहर में किसान, चरवाहे और बच्चे उसकी घनी छाया में बैठकर सुस्ताते थे। कुछ लोग सड़क चौड़ी करने के लिए उसे काटना चाहते थे, पर गाँव की पंचायत ने निर्णय लिया कि सड़क को थोड़ा घुमाकर बनाया जाए। आज वही बरगद गाँव की पहचान बन गया है और अनेक पक्षियों का बसेरा भी है।\n\nगाँव की पंचायत ने बरगद के पेड़ के संबंध में क्या निर्णय लिया?",
       "o": [
-        "Because she wants shade for herself very soon",
-        "Because she wants people in the future to enjoy its shade",
-        "Because the neighbours asked her to look after it",
-        "Because she wants to sell its leaves"
+        "बरगद के पेड़ को काट दिया जाए",
+        "सड़क का निर्माण पूरी तरह रोक दिया जाए",
+        "सड़क को थोड़ा घुमाकर बनाया जाए",
+        "बरगद की जगह नया पेड़ लगाया जाए"
       ],
-      "a": 1,
-      "e": "She says she is not planting it for herself and that children not yet born will sit under it one day, so she is planting for future generations."
+      "a": 2,
+      "e": "गद्यांश में स्पष्ट लिखा है कि पंचायत ने पेड़ बचाने के लिए सड़क को थोड़ा घुमाकर बनाने का निर्णय लिया।"
     },
     {
       "id": "DAILY_2026_12_06_Q14",
-      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nThe word 'sapling' in the passage means:",
+      "q": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nगाँव के किनारे एक पुराना बरगद का पेड़ था। गर्मियों की दोपहर में किसान, चरवाहे और बच्चे उसकी घनी छाया में बैठकर सुस्ताते थे। कुछ लोग सड़क चौड़ी करने के लिए उसे काटना चाहते थे, पर गाँव की पंचायत ने निर्णय लिया कि सड़क को थोड़ा घुमाकर बनाया जाए। आज वही बरगद गाँव की पहचान बन गया है और अनेक पक्षियों का बसेरा भी है।\n\nगद्यांश में प्रयुक्त 'सुस्ताना' शब्द का अर्थ है—",
       "o": [
-        "a young tree",
-        "a dry branch",
-        "a fallen leaf",
-        "a large garden"
+        "थकान मिटाने के लिए आराम करना",
+        "तेज़ी से दौड़ना",
+        "ज़ोर-ज़ोर से बातें करना",
+        "नया काम शुरू करना"
       ],
       "a": 0,
-      "e": "A sapling is a young tree; the passage confirms this by saying it will take years to give any shade."
+      "e": "'सुस्ताना' का अर्थ है थकान दूर करने के लिए कुछ देर विश्राम करना; लोग दोपहर में बरगद की छाया में आराम करते थे।"
     },
     {
       "id": "DAILY_2026_12_06_Q15",
-      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nWhat does the last sentence suggest about Meena?",
+      "q": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nगाँव के किनारे एक पुराना बरगद का पेड़ था। गर्मियों की दोपहर में किसान, चरवाहे और बच्चे उसकी घनी छाया में बैठकर सुस्ताते थे। कुछ लोग सड़क चौड़ी करने के लिए उसे काटना चाहते थे, पर गाँव की पंचायत ने निर्णय लिया कि सड़क को थोड़ा घुमाकर बनाया जाए। आज वही बरगद गाँव की पहचान बन गया है और अनेक पक्षियों का बसेरा भी है।\n\n'अनेक पक्षियों का बसेरा' में 'बसेरा' शब्द का अर्थ है—",
       "o": [
-        "She wants to change her school.",
-        "She feels the neighbours were right.",
-        "She dislikes hot afternoons.",
-        "She now values what earlier generations did for others."
+        "भोजन",
+        "लंबी यात्रा",
+        "आपसी झगड़ा",
+        "रहने का स्थान या ठिकाना"
       ],
       "a": 3,
-      "e": "Thinking about the people who planted the old banyan, whose shade she now enjoys, shows she has come to understand and value her grandmother's idea of planting for others."
+      "e": "'बसेरा' का अर्थ है निवास-स्थान या ठिकाना; बरगद का पेड़ पक्षियों के रहने की जगह है।"
     },
     {
       "id": "DAILY_2026_12_06_Q16",
-      "q": "Read the passage and answer the question.\n\nEvery morning, Meena's grandmother waters the small neem sapling outside their house. When the neighbours laugh and say the tree will take years to give any shade, she only smiles. \"I am not planting it for myself,\" she tells them. \"Children who are not yet born will sit under it one day.\" Meena did not understand these words when she was little. But now, on hot afternoons, she often thinks about the people who planted the old banyan tree near her school.\n\nWhich of the following is the most suitable title for the passage?",
+      "q": "निम्नलिखित गद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nगाँव के किनारे एक पुराना बरगद का पेड़ था। गर्मियों की दोपहर में किसान, चरवाहे और बच्चे उसकी घनी छाया में बैठकर सुस्ताते थे। कुछ लोग सड़क चौड़ी करने के लिए उसे काटना चाहते थे, पर गाँव की पंचायत ने निर्णय लिया कि सड़क को थोड़ा घुमाकर बनाया जाए। आज वही बरगद गाँव की पहचान बन गया है और अनेक पक्षियों का बसेरा भी है।\n\nइस गद्यांश का मुख्य संदेश क्या है?",
       "o": [
-        "The Angry Neighbours",
-        "Meena's New School",
-        "Planting for Tomorrow",
-        "How to Water a Garden"
+        "सड़कें हमेशा सीधी ही बनाई जानी चाहिए",
+        "विकास कार्य करते समय भी पेड़ों और प्रकृति की रक्षा का ध्यान रखना चाहिए",
+        "पंचायत के निर्णय प्रायः गलत होते हैं",
+        "गर्मियों में खेतों में काम नहीं करना चाहिए"
       ],
-      "a": 2,
-      "e": "The passage is about planting a tree for the benefit of future generations, which 'Planting for Tomorrow' captures best."
+      "a": 1,
+      "e": "पंचायत ने सड़क बनाने के साथ-साथ पेड़ को भी बचाया, जिससे विकास और प्रकृति-संरक्षण में संतुलन का संदेश मिलता है।"
     },
     {
       "id": "DAILY_2026_12_06_Q17",
-      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhat happens to the kite when its string is cut?",
+      "q": "निम्नलिखित पद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nनन्ही चिड़िया तिनके लाती,\nचुन-चुन कर वह नीड़ बनाती।\nआँधी आए, बादल गरजें,\nफिर भी हिम्मत नहीं गँवाती।\n\nपद्यांश में प्रयुक्त 'नीड़' शब्द का अर्थ है—",
       "o": [
-        "It flies even higher.",
-        "It floats away to a far land.",
-        "It stays still in the sky.",
-        "It falls to the ground."
+        "पंख",
+        "दाना",
+        "पेड़ की डाल",
+        "घोंसला"
       ],
       "a": 3,
-      "e": "The poem says that when the string is cut the kite 'tumbles down' and lies 'on the dusty ground'."
+      "e": "'नीड़' का अर्थ घोंसला है; चिड़िया तिनके चुनकर अपना घोंसला बनाती है।"
     },
     {
       "id": "DAILY_2026_12_06_Q18",
-      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhen the kite falls, the poet compares it to:",
+      "q": "निम्नलिखित पद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nनन्ही चिड़िया तिनके लाती,\nचुन-चुन कर वह नीड़ बनाती।\nआँधी आए, बादल गरजें,\nफिर भी हिम्मत नहीं गँवाती।\n\n'चुन-चुन' में किस प्रकार का शब्द-प्रयोग है?",
       "o": [
-        "a falling leaf",
-        "a broken bird",
-        "a dark cloud",
-        "a paper boat"
+        "विलोम शब्द-युग्म",
+        "पुनरुक्त शब्द (एक ही शब्द की आवृत्ति)",
+        "पर्यायवाची शब्द-युग्म",
+        "सामासिक शब्द"
       ],
       "a": 1,
-      "e": "The fallen kite is described as 'A broken bird on the dusty ground'."
+      "e": "'चुन-चुन' में एक ही शब्द 'चुन' दो बार आया है, इसलिए यह पुनरुक्त शब्द है, जो क्रिया के बार-बार होने का भाव देता है।"
     },
     {
       "id": "DAILY_2026_12_06_Q19",
-      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhat is the central message of the poem?",
+      "q": "निम्नलिखित पद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nनन्ही चिड़िया तिनके लाती,\nचुन-चुन कर वह नीड़ बनाती।\nआँधी आए, बादल गरजें,\nफिर भी हिम्मत नहीं गँवाती।\n\nपद्यांश से चिड़िया के किस गुण का पता चलता है?",
       "o": [
-        "Kites should be flown only on windy days.",
-        "We should break free from every tie in life.",
-        "The bonds that seem to limit us often support and guide us.",
-        "Strong winds are dangerous for children."
+        "आलस्य",
+        "डरपोकपन",
+        "साहस और लगन",
+        "घमंड"
       ],
       "a": 2,
-      "e": "The last two lines say that the ties which seem to hold us back are often what keep us on track, just as the string lets the kite fly."
+      "e": "आँधी और गरजते बादलों के बीच भी चिड़िया हिम्मत नहीं हारती और घोंसला बनाती रहती है—यह उसके साहस और लगन को दर्शाता है।"
     },
     {
       "id": "DAILY_2026_12_06_Q20",
-      "q": "Read the poem and answer the question.\n\nMy kite climbs high on a string so thin,\nIt leans on the wind and will not give in;\nBut cut the string and it tumbles down,\nA broken bird on the dusty ground.\nThe ties that seem to hold us back\nAre often what keeps us on track.\n\nWhich pair of words from the poem rhyme with each other?",
+      "q": "निम्नलिखित पद्यांश को पढ़कर प्रश्न का उत्तर दीजिए।\n\nनन्ही चिड़िया तिनके लाती,\nचुन-चुन कर वह नीड़ बनाती।\nआँधी आए, बादल गरजें,\nफिर भी हिम्मत नहीं गँवाती।\n\n'आँधी आए, बादल गरजें' पंक्ति किसकी ओर संकेत करती है?",
       "o": [
-        "thin – in",
-        "high – wind",
-        "string – cut",
-        "climbs – leans"
+        "जीवन में आने वाली कठिनाइयों और बाधाओं की ओर",
+        "वसंत ऋतु के आनंद की ओर",
+        "चिड़िया के भोजन की ओर",
+        "खेतों में पकती फसल की ओर"
       ],
       "a": 0,
-      "e": "'Thin' and 'in' end the first two lines with the same sound, so they rhyme; the other pairs do not."
+      "e": "आँधी और गरजते बादल यहाँ संकटों के प्रतीक हैं, जिनके बावजूद चिड़िया हिम्मत नहीं छोड़ती।"
     }
   ]
 }

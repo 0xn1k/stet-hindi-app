@@ -2,248 +2,248 @@
   "quiz_id": "DAILY_2026_12_09",
   "date": "2026-12-09",
   "title": "दैनिक शिक्षक पात्रता क्विज़",
-  "subject_id": "ENGLISH",
+  "subject_id": "HINDI",
   "duration_minutes": 10,
   "questions": [
     {
       "id": "DAILY_2026_12_09_Q01",
-      "q": "Remedial teaching in a language classroom is primarily meant to:",
+      "q": "उपचारात्मक शिक्षण की योजना बनाने से पहले शिक्षक को सबसे पहले क्या करना चाहिए?",
       "o": [
-        "give the same extra homework to every learner in the class",
-        "identify specific learning difficulties of learners and address them through targeted instruction",
-        "rank learners according to their marks in the term examination",
-        "repeat the same lesson in exactly the same way for the whole class"
+        "योगात्मक परीक्षा लेकर परिणाम घोषित करना",
+        "निदानात्मक परीक्षण द्वारा बच्चों की विशिष्ट कठिनाइयों की पहचान",
+        "बच्चों को अंकों के आधार पर श्रेणी देना",
+        "नई और कठिन पाठ्यपुस्तक चुनना"
       ],
       "a": 1,
-      "e": "Remedial teaching follows diagnosis: it targets the particular gaps or errors a learner has, using methods suited to that learner."
+      "e": "उपचार से पहले निदान आवश्यक है; निदानात्मक परीक्षण से पता चलता है कि बच्चे को ठीक-ठीक कहाँ और क्यों कठिनाई हो रही है।"
     },
     {
       "id": "DAILY_2026_12_09_Q02",
-      "q": "Before planning remedial instruction in English, a teacher should first:",
+      "q": "कक्षा 3 का एक बच्चा 'वन' को 'बन' और 'वीर' को 'बीर' लिखता और बोलता है। उपचार के लिए सबसे उपयुक्त गतिविधि है—",
       "o": [
-        "conduct a diagnostic assessment to find out the learners' specific errors and gaps",
-        "hold a summative examination and declare the results",
-        "assign grades to all learners",
-        "choose a new, more difficult textbook"
+        "दोनों शब्दों को सौ-सौ बार लिखवाना",
+        "पूरी कक्षा के सामने उसे डाँटना",
+        "उसे अगली कक्षा का पाठ पढ़ाना",
+        "'वन-बन' जैसे शब्द-युग्मों को सुनकर, बोलकर और पहचानकर दोनों ध्वनियों के अंतर का अभ्यास कराना"
       ],
-      "a": 0,
-      "e": "Remedial work must be based on diagnosis; a diagnostic assessment reveals exactly where and why learners are struggling."
+      "a": 3,
+      "e": "ध्वनि-भेद वाले शब्द-युग्मों के सुनने-बोलने के अभ्यास से बच्चा 'व' और 'ब' का अंतर पहचानना और सही प्रयोग करना सीखता है।"
     },
     {
       "id": "DAILY_2026_12_09_Q03",
-      "q": "A Class 3 learner often confuses the letters 'b' and 'd' while reading and writing. The most appropriate remedial strategy is to:",
+      "q": "उपचारात्मक शिक्षण के संबंध में कौन-सा कथन सही है?",
       "o": [
-        "make the learner copy both letters a hundred times as a punishment",
-        "move the learner on to longer texts so that the problem disappears with time",
-        "use multisensory activities such as tracing the letters in sand and with letter cards, along with picture-word associations",
-        "tell the learner's parents that the child cannot learn to read"
+        "यह व्यक्तिगत रूप से या छोटे समूहों में, बच्चे की आवश्यकता और गति के अनुसार दिया जाता है",
+        "यह पूरी कक्षा को एक ही गति से दिया जाता है",
+        "यह केवल वार्षिक परीक्षा से एक सप्ताह पहले दिया जाता है",
+        "इसमें केवल आदर्श उत्तर रटवाए जाते हैं"
       ],
-      "a": 2,
-      "e": "Multisensory (see–say–touch–trace) activities help learners form clear mental images of confusable letters; punishment or ignoring the problem does not."
+      "a": 0,
+      "e": "उपचारात्मक शिक्षण प्रत्येक बच्चे की विशिष्ट कठिनाई पर केंद्रित होता है, इसलिए यह व्यक्तिगत या छोटे समूहों में सबसे प्रभावी होता है।"
     },
     {
       "id": "DAILY_2026_12_09_Q04",
-      "q": "Remedial teaching is likely to be most effective when it is:",
+      "q": "एक बच्ची 'दीवार' को 'दिवार' और 'चीनी' को 'चिनी' लिखती है। उसकी इस कठिनाई को दूर करने के लिए सबसे उपयुक्त उपाय है—",
       "o": [
-        "conducted only a week before the final examination",
-        "delivered to the whole class at one uniform pace",
-        "focused on memorising model answers",
-        "organised for small groups or individuals, according to each learner's needs and pace"
+        "मात्राओं की परिभाषाएँ रटवाना",
+        "गलत शब्दों पर लाल घेरा लगाकर कॉपी लौटा देना",
+        "ह्रस्व-दीर्घ मात्राओं वाले शब्दों को उच्चारण पर ध्यान देते हुए बोलने और शब्द-कार्डों से तुलना करने का अभ्यास",
+        "उसे लिखने का कार्य देना बंद कर देना"
       ],
-      "a": 3,
-      "e": "Remedial help works best when it is individualised or in small groups, so the teacher can address each learner's particular difficulty at a suitable pace."
+      "a": 2,
+      "e": "ह्रस्व (ि) और दीर्घ (ी) मात्रा का अंतर उच्चारण से जुड़ा है; सही उच्चारण और तुलनात्मक अभ्यास से बच्ची सही मात्रा लगाना सीखती है।"
     },
     {
       "id": "DAILY_2026_12_09_Q05",
-      "q": "Identify the part of speech of the word 'beautifully' in the sentence: 'She sings beautifully.'",
+      "q": "'बचपन' शब्द संज्ञा के किस भेद का उदाहरण है?",
       "o": [
-        "Adjective",
-        "Noun",
-        "Verb",
-        "Adverb"
+        "भाववाचक संज्ञा",
+        "जातिवाचक संज्ञा",
+        "व्यक्तिवाचक संज्ञा",
+        "द्रव्यवाचक संज्ञा"
       ],
-      "a": 3,
-      "e": "'Beautifully' modifies the verb 'sings', telling us how she sings, so it is an adverb (of manner)."
+      "a": 0,
+      "e": "'बचपन' किसी वस्तु या व्यक्ति का नहीं, बल्कि एक अवस्था का बोध कराता है, इसलिए यह भाववाचक संज्ञा है।"
     },
     {
       "id": "DAILY_2026_12_09_Q06",
-      "q": "In the sentence 'The jury gave its verdict after a long discussion', the word 'jury' is a/an:",
+      "q": "'सेना' शब्द संज्ञा के किस भेद में आता है?",
       "o": [
-        "collective noun",
-        "abstract noun",
-        "proper noun",
-        "material noun"
+        "भाववाचक संज्ञा",
+        "द्रव्यवाचक संज्ञा",
+        "व्यक्तिवाचक संज्ञा",
+        "समूहवाचक संज्ञा"
       ],
-      "a": 0,
-      "e": "'Jury' names a group of persons considered as one body, so it is a collective noun."
+      "a": 3,
+      "e": "'सेना' सैनिकों के समूह का बोध कराती है, इसलिए यह समूहवाचक संज्ञा है।"
     },
     {
       "id": "DAILY_2026_12_09_Q07",
-      "q": "In the sentence 'Who is knocking at the door?', the word 'Who' is a/an:",
+      "q": "'मित्र' शब्द की भाववाचक संज्ञा है—",
       "o": [
-        "relative pronoun",
-        "interrogative pronoun",
-        "demonstrative pronoun",
-        "reflexive pronoun"
+        "मित्रवत",
+        "मित्रों",
+        "मित्रता",
+        "मित्रवर"
       ],
-      "a": 1,
-      "e": "'Who' is used here to ask a question and stands for the unknown person, so it is an interrogative pronoun."
+      "a": 2,
+      "e": "'मित्र' जातिवाचक संज्ञा है; इसमें 'ता' प्रत्यय जोड़ने से भाववाचक संज्ञा 'मित्रता' बनती है।"
     },
     {
       "id": "DAILY_2026_12_09_Q08",
-      "q": "In the sentence 'The earth moves round the sun', the word 'round' is a/an:",
+      "q": "'आज भी देश में जयचंदों की कमी नहीं है।'—इस वाक्य में 'जयचंदों' किसका उदाहरण है?",
       "o": [
-        "noun",
-        "adjective",
-        "preposition",
-        "verb"
+        "जातिवाचक संज्ञा का व्यक्तिवाचक संज्ञा के रूप में प्रयोग",
+        "भाववाचक संज्ञा",
+        "समूहवाचक संज्ञा",
+        "व्यक्तिवाचक संज्ञा का जातिवाचक संज्ञा के रूप में प्रयोग"
       ],
-      "a": 2,
-      "e": "Here 'round' is followed by the object 'the sun' and shows its relation to the verb 'moves', so it is a preposition."
+      "a": 3,
+      "e": "'जयचंद' एक व्यक्ति का नाम है, पर यहाँ यह 'देशद्रोही' जैसे गुण वाले सभी लोगों के लिए प्रयुक्त हुआ है, इसलिए यह जातिवाचक रूप में प्रयोग है।"
     },
     {
       "id": "DAILY_2026_12_09_Q09",
-      "q": "Choose the correct option to fill in the blank: 'She ______ in Delhi since 2015.'",
+      "q": "'कोई दरवाज़े पर खड़ा है।'—इस वाक्य में 'कोई' कौन-सा सर्वनाम है?",
       "o": [
-        "is living",
-        "lived",
-        "has been living",
-        "was living"
+        "निश्चयवाचक सर्वनाम",
+        "प्रश्नवाचक सर्वनाम",
+        "अनिश्चयवाचक सर्वनाम",
+        "संबंधवाचक सर्वनाम"
       ],
       "a": 2,
-      "e": "An action that began in the past and is still continuing, with 'since' + point of time, takes the present perfect continuous: 'has been living'."
+      "e": "'कोई' से किसी निश्चित व्यक्ति का बोध नहीं होता, इसलिए यह अनिश्चयवाचक सर्वनाम है।"
     },
     {
       "id": "DAILY_2026_12_09_Q10",
-      "q": "Choose the correct option to fill in the blank: 'By the time we reached the station, the train ______.'",
+      "q": "'मैं यह काम अपने-आप कर लूँगा।'—इस वाक्य में 'अपने-आप' कौन-सा सर्वनाम है?",
       "o": [
-        "has left",
-        "leaves",
-        "left",
-        "had left"
+        "निजवाचक सर्वनाम",
+        "पुरुषवाचक सर्वनाम",
+        "संबंधवाचक सर्वनाम",
+        "निश्चयवाचक सर्वनाम"
       ],
-      "a": 3,
-      "e": "Of two past actions, the one completed earlier takes the past perfect; the train left before we reached, so 'had left' is correct."
+      "a": 0,
+      "e": "'अपने-आप' कर्ता के स्वयं के लिए प्रयुक्त हुआ है, इसलिए यह निजवाचक सर्वनाम है।"
     },
     {
       "id": "DAILY_2026_12_09_Q11",
-      "q": "Identify the tense of the verb in the sentence: 'They will have finished the project by next Monday.'",
+      "q": "'जो परिश्रम करेगा, वह सफल होगा।'—इस वाक्य में 'जो' कौन-सा सर्वनाम है?",
       "o": [
-        "Future perfect",
-        "Future continuous",
-        "Future perfect continuous",
-        "Simple future"
+        "प्रश्नवाचक सर्वनाम",
+        "संबंधवाचक सर्वनाम",
+        "अनिश्चयवाचक सर्वनाम",
+        "निजवाचक सर्वनाम"
       ],
-      "a": 0,
-      "e": "'Will have + past participle' (will have finished) shows an action that will be completed before a point in the future: the future perfect tense."
+      "a": 1,
+      "e": "'जो' वाक्य के एक अंश का संबंध दूसरे अंश ('वह') से जोड़ता है, इसलिए यह संबंधवाचक सर्वनाम है।"
     },
     {
       "id": "DAILY_2026_12_09_Q12",
-      "q": "Choose the correct option to fill in the blank: 'Look! The children ______ in the rain.'",
+      "q": "हिंदी व्याकरण में सर्वनाम के कितने भेद माने जाते हैं?",
       "o": [
-        "play",
-        "are playing",
-        "played",
-        "have played"
+        "चार",
+        "पाँच",
+        "छह",
+        "आठ"
       ],
-      "a": 1,
-      "e": "'Look!' shows the action is happening at the moment of speaking, so the present continuous 'are playing' is required."
+      "a": 2,
+      "e": "सर्वनाम के छह भेद हैं—पुरुषवाचक, निश्चयवाचक, अनिश्चयवाचक, संबंधवाचक, प्रश्नवाचक और निजवाचक।"
     },
     {
       "id": "DAILY_2026_12_09_Q13",
-      "q": "Choose the sentence in which the article is used correctly.",
+      "q": "'थोड़ा दूध ले आओ।'—इस वाक्य में 'थोड़ा' कौन-सा विशेषण है?",
       "o": [
-        "He is a honest man.",
-        "She teaches at an university.",
-        "I saw a elephant in the zoo.",
-        "He waited for an hour at the bus stop."
+        "संख्यावाचक विशेषण",
+        "गुणवाचक विशेषण",
+        "सार्वनामिक विशेषण",
+        "परिमाणवाचक विशेषण"
       ],
       "a": 3,
-      "e": "'Hour' begins with a vowel sound (the 'h' is silent), so 'an hour' is correct; 'honest' needs 'an', while 'university' (/ju:/ sound) needs 'a' and 'elephant' needs 'an'."
+      "e": "'थोड़ा' दूध की मात्रा (परिमाण) बताता है, गिनती नहीं, इसलिए यह (अनिश्चित) परिमाणवाचक विशेषण है।"
     },
     {
       "id": "DAILY_2026_12_09_Q14",
-      "q": "Choose the correct option to fill in the blank: '______ sun rises in the east.'",
+      "q": "'वह लड़का बहुत होशियार है।'—इस वाक्य में 'वह' क्या है?",
       "o": [
-        "The",
-        "A",
-        "An",
-        "No article"
+        "निश्चयवाचक सर्वनाम",
+        "सार्वनामिक विशेषण",
+        "गुणवाचक विशेषण",
+        "संख्यावाचक विशेषण"
       ],
-      "a": 0,
-      "e": "The definite article 'the' is used before things that are unique, such as the sun, the moon and the earth."
+      "a": 1,
+      "e": "जब सर्वनाम संज्ञा से पहले आकर उसकी विशेषता बताता है, तब वह सार्वनामिक विशेषण कहलाता है; यहाँ 'वह' संज्ञा 'लड़का' से पहले आया है।"
     },
     {
       "id": "DAILY_2026_12_09_Q15",
-      "q": "Choose the correct preposition to fill in the blank: 'He has been ill ______ Monday.'",
+      "q": "'काली गाय घास चर रही है।'—इस वाक्य में विशेष्य कौन-सा है?",
       "o": [
-        "for",
-        "since",
-        "from",
-        "by"
+        "काली",
+        "गाय",
+        "घास",
+        "चर रही है"
       ],
       "a": 1,
-      "e": "With the perfect tense, 'since' is used before a point of time (Monday), while 'for' is used before a period of time (e.g. three days)."
+      "e": "जिस संज्ञा की विशेषता बताई जाए, वह विशेष्य होता है; यहाँ 'काली' विशेषण है और उसका विशेष्य 'गाय' है।"
     },
     {
       "id": "DAILY_2026_12_09_Q16",
-      "q": "Choose the correct preposition to fill in the blank: 'He was accused ______ theft.'",
+      "q": "'लघु' विशेषण का उत्तमावस्था रूप है—",
       "o": [
-        "for",
-        "with",
-        "of",
-        "about"
+        "लघुतम",
+        "लघुतर",
+        "लघुता",
+        "लघुत्व"
       ],
-      "a": 2,
-      "e": "The verb 'accuse' takes the preposition 'of' (accused of theft); 'with' goes with 'charged' (charged with theft)."
+      "a": 0,
+      "e": "तुलना की तीन अवस्थाएँ हैं—मूलावस्था (लघु), उत्तरावस्था (लघुतर) और उत्तमावस्था (लघुतम)।"
     },
     {
       "id": "DAILY_2026_12_09_Q17",
-      "q": "Choose the correct passive form of: 'She writes a letter.'",
+      "q": "निम्नलिखित में से किस वाक्य में अकर्मक क्रिया है?",
       "o": [
-        "A letter is written by her.",
-        "A letter was written by her.",
-        "A letter is being written by her.",
-        "A letter has been written by her."
+        "राम पुस्तक पढ़ता है।",
+        "माँ खाना बना रही है।",
+        "सीता पत्र लिखती है।",
+        "बच्चा सो रहा है।"
       ],
-      "a": 0,
-      "e": "The active sentence is in the simple present, so the passive uses 'is/are + past participle': 'A letter is written by her.'"
+      "a": 3,
+      "e": "'सोना' क्रिया का कोई कर्म नहीं है और उसका फल सीधे कर्ता पर पड़ता है, इसलिए यह अकर्मक क्रिया है; बाकी वाक्यों में कर्म (पुस्तक, खाना, पत्र) है।"
     },
     {
       "id": "DAILY_2026_12_09_Q18",
-      "q": "Choose the correct passive form of: 'Who taught you English?'",
+      "q": "'लिखना' क्रिया का द्वितीय प्रेरणार्थक रूप है—",
       "o": [
-        "Who was taught English by you?",
-        "By whom were you taught English?",
-        "By whom you were taught English?",
-        "Whom was English taught?"
+        "लिखाना",
+        "लिखता",
+        "लिखवाना",
+        "लिखित"
       ],
-      "a": 1,
-      "e": "In the passive, 'Who' becomes 'By whom', and the question keeps the auxiliary before the subject: 'By whom were you taught English?'"
+      "a": 2,
+      "e": "'लिखना' का प्रथम प्रेरणार्थक रूप 'लिखाना' और द्वितीय प्रेरणार्थक रूप 'लिखवाना' है, जिसमें कर्ता किसी दूसरे से काम करवाता है।"
     },
     {
       "id": "DAILY_2026_12_09_Q19",
-      "q": "Choose the correct indirect speech of: He said, \"I am tired.\"",
+      "q": "'अध्यापक ने छात्रों को हिंदी पढ़ाई।'—इस वाक्य में प्रयुक्त क्रिया है—",
       "o": [
-        "He told that he was tired.",
-        "He said that I was tired.",
-        "He said that he was tired.",
-        "He said that he had been tired."
+        "अकर्मक क्रिया",
+        "द्विकर्मक क्रिया",
+        "संयुक्त क्रिया",
+        "नामधातु क्रिया"
       ],
-      "a": 2,
-      "e": "With a past reporting verb, 'I' changes to 'he' and 'am' changes to 'was'; 'told' cannot be used without an object (told me/him)."
+      "a": 1,
+      "e": "इस वाक्य में दो कर्म हैं—'छात्रों को' (गौण कर्म) और 'हिंदी' (मुख्य कर्म), इसलिए 'पढ़ाई' द्विकर्मक क्रिया है।"
     },
     {
       "id": "DAILY_2026_12_09_Q20",
-      "q": "Choose the correct indirect speech of: The teacher said to the students, \"Do not make a noise.\"",
+      "q": "निम्नलिखित में से नामधातु क्रिया कौन-सी है?",
       "o": [
-        "The teacher said to the students that do not make a noise.",
-        "The teacher told the students that they do not make a noise.",
-        "The teacher asked the students to not making a noise.",
-        "The teacher told the students not to make a noise."
+        "हथियाना",
+        "दौड़ना",
+        "पढ़ना",
+        "सोचना"
       ],
-      "a": 3,
-      "e": "A negative command is reported with a verb like 'told/ordered' + object + 'not to' + base form of the verb: 'told the students not to make a noise.'"
+      "a": 0,
+      "e": "संज्ञा, सर्वनाम या विशेषण से बनी क्रिया नामधातु कहलाती है; 'हथियाना' संज्ञा 'हाथ' से बनी है।"
     }
   ]
 }

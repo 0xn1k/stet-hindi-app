@@ -2,248 +2,248 @@
   "quiz_id": "DAILY_2026_12_08",
   "date": "2026-12-08",
   "title": "दैनिक शिक्षक पात्रता क्विज़",
-  "subject_id": "ENGLISH",
+  "subject_id": "HINDI",
   "duration_minutes": 10,
   "questions": [
     {
       "id": "DAILY_2026_12_08_Q01",
-      "q": "In a Class 4 English lesson, learners are encouraged to use all the languages they know — moving between their home language and English — to discuss and make sense of a story. This practice is known as:",
+      "q": "राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 के अनुसार कक्षा में बहुभाषिकता को किस रूप में देखा जाना चाहिए?",
       "o": [
-        "immersion",
-        "translanguaging",
-        "the grammar-translation method",
-        "language shift"
+        "एक संसाधन के रूप में",
+        "एक बाधा के रूप में",
+        "एक समस्या के रूप में, जिसे समाप्त करना है",
+        "केवल उच्च कक्षाओं के लिए उपयोगी तत्त्व के रूप में"
       ],
-      "a": 1,
-      "e": "Translanguaging lets multilingual learners draw on their whole language repertoire to make meaning, treating home languages as a support for learning English."
+      "a": 0,
+      "e": "राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 बहुभाषिकता को बच्चे की पहचान का हिस्सा और कक्षा के लिए एक संसाधन मानती है।"
     },
     {
       "id": "DAILY_2026_12_08_Q02",
-      "q": "A learner with low vision is part of an inclusive English classroom. Which of the following is the most appropriate way to support her?",
+      "q": "एक कक्षा में बच्चे अलग-अलग घरेलू भाषाएँ बोलते हैं। शिक्षक के लिए सबसे उपयुक्त तरीका है—",
       "o": [
-        "Seat her at the back of the class and exempt her from reading tasks",
-        "Ask her only to listen while other learners take part in activities",
-        "Provide audio texts, large-print or tactile materials and plenty of chances for oral participation",
-        "Give her extra grammar exercises in place of reading activities"
+        "कक्षा में केवल मानक हिंदी में बोलने की अनुमति देना",
+        "घरेलू भाषा बोलने पर बच्चों को दंड देना",
+        "बच्चों की घरेलू भाषाओं का उपयोग करते हुए उन्हें मानक हिंदी से जोड़ना",
+        "अलग-अलग भाषा वाले बच्चों को अलग-अलग बिठाना"
       ],
       "a": 2,
-      "e": "Inclusive teaching adapts materials and modes (audio, large print, tactile, oral) so the learner takes part fully, instead of excluding her from tasks."
+      "e": "बच्चों की अपनी भाषा को आधार बनाकर नई भाषा सिखाने से वे सहज महसूस करते हैं और बेहतर सीखते हैं।"
     },
     {
       "id": "DAILY_2026_12_08_Q03",
-      "q": "A teacher gives the same story to the whole class but sets different tasks: some learners arrange picture cards in sequence, some answer questions, and others write a new ending. The teacher is using:",
+      "q": "बहुभाषी कक्षा के लिए निम्नलिखित में से कौन-सी गतिविधि सबसे उपयुक्त है?",
       "o": [
-        "differentiated instruction",
-        "rote learning",
-        "streaming learners into separate classes",
-        "summative assessment"
+        "हिंदी के कठिन शब्दों का श्रुतलेख लेना",
+        "बच्चों से किसी वस्तु का नाम उनकी अपनी-अपनी भाषा में पूछकर उनकी तुलना करना",
+        "केवल पाठ्यपुस्तक का सस्वर वाचन करवाना",
+        "व्याकरण के नियम रटवाना"
       ],
-      "a": 0,
-      "e": "Differentiated instruction offers varied tasks on the same content so that learners with different levels and learning styles can all participate meaningfully."
+      "a": 1,
+      "e": "एक ही वस्तु के लिए विभिन्न भाषाओं के शब्दों की तुलना करने से सभी बच्चों की भाषा को सम्मान मिलता है और भाषायी समझ बढ़ती है।"
     },
     {
       "id": "DAILY_2026_12_08_Q04",
-      "q": "A first-generation learner hardly ever speaks in English class and looks anxious when asked a question. What should the teacher do first?",
+      "q": "निःशुल्क और अनिवार्य बाल शिक्षा का अधिकार अधिनियम, 2009 के अनुसार शिक्षा का माध्यम, जहाँ तक व्यावहारिक हो, क्या होना चाहिए?",
       "o": [
-        "Call on her repeatedly in front of the class so that she gets used to speaking",
-        "Correct every error she makes immediately so that she learns faster",
-        "Give her extra written grammar homework every day",
-        "Create a non-threatening atmosphere and involve her in pair and small-group work"
+        "अंग्रेज़ी भाषा",
+        "संस्कृत भाषा",
+        "केवल केंद्र सरकार की राजभाषा",
+        "बच्चे की मातृभाषा"
       ],
       "a": 3,
-      "e": "A supportive, low-anxiety environment and pair/group work give a hesitant learner safe chances to speak before she faces the whole class."
+      "e": "शिक्षा का अधिकार अधिनियम, 2009 की धारा 29(2) के अनुसार शिक्षा का माध्यम यथासंभव बच्चे की मातृभाषा होना चाहिए।"
     },
     {
       "id": "DAILY_2026_12_08_Q05",
-      "q": "A Class 3 learner of average intelligence speaks fluently but reads very slowly, struggles to decode words and often confuses letters such as 'b' and 'd'. The learner is most likely showing signs of:",
+      "q": "डिस्लेक्सिया मुख्य रूप से किससे संबंधित अधिगम-अक्षमता है?",
       "o": [
-        "dysgraphia",
-        "dyscalculia",
-        "dyslexia",
-        "dyspraxia"
+        "गणितीय गणना से",
+        "पढ़ने (पठन) से",
+        "शारीरिक गतिविधियों के समन्वय से",
+        "सुनने की शारीरिक क्षमता से"
       ],
-      "a": 2,
-      "e": "Dyslexia is a specific learning difficulty that mainly affects reading — decoding, word recognition and spelling — and is not related to intelligence."
+      "a": 1,
+      "e": "डिस्लेक्सिया पठन-संबंधी अधिगम-अक्षमता है, जिसमें बच्चे को अक्षरों और शब्दों को पहचानने तथा धाराप्रवाह पढ़ने में कठिनाई होती है।"
     },
     {
       "id": "DAILY_2026_12_08_Q06",
-      "q": "A learner understands a story well and can retell it orally, but his handwriting is hard to read, letters are badly formed and spacing between words is uneven. This difficulty is known as:",
+      "q": "एक बच्चे की लिखावट बहुत अस्पष्ट है, वह अक्षरों को ठीक से नहीं बना पाता और लिखते समय शब्दों के बीच उचित दूरी नहीं रख पाता। यह किस अधिगम-अक्षमता का संकेत हो सकता है?",
       "o": [
-        "dysgraphia",
-        "dyslexia",
-        "aphasia",
-        "dyscalculia"
+        "डिस्कैलकुलिया (गणना-विकार)",
+        "हकलाना (वाक्-विकार)",
+        "श्रवण-दोष",
+        "डिस्ग्राफ़िया (लेखन-विकार)"
       ],
-      "a": 0,
-      "e": "Dysgraphia is a learning difficulty related to writing, seen in poor handwriting, letter formation, spacing and putting thoughts down on paper."
+      "a": 3,
+      "e": "डिस्ग्राफ़िया लेखन से जुड़ी अधिगम-अक्षमता है, जिसमें अक्षर बनाने, लिखावट और लिखित अभिव्यक्ति में कठिनाई होती है।"
     },
     {
       "id": "DAILY_2026_12_08_Q07",
-      "q": "In error analysis, a 'mistake' is different from an 'error' because a mistake:",
+      "q": "भाषा सीखते समय बच्चों द्वारा की गई त्रुटियों के बारे में कौन-सा दृष्टिकोण सही है?",
       "o": [
-        "is made only by beginners",
-        "shows that the learner does not know the rule",
-        "can never be corrected by the learner",
-        "is a slip in performance that the learner can correct on their own"
+        "त्रुटियाँ सीखने की प्रक्रिया का स्वाभाविक हिस्सा हैं और बच्चे की सोच की झलक देती हैं",
+        "त्रुटियाँ केवल बच्चे की लापरवाही दर्शाती हैं",
+        "हर त्रुटि पर तुरंत दंड देना चाहिए",
+        "त्रुटियों पर ध्यान देने या उन्हें सुधारने की कोई आवश्यकता नहीं है"
       ],
-      "a": 3,
-      "e": "S. P. Corder distinguished mistakes (performance slips the learner can self-correct) from errors, which reflect a gap in the learner's knowledge of the language."
+      "a": 0,
+      "e": "त्रुटियों से शिक्षक को पता चलता है कि बच्चा भाषा के नियमों को किस तरह समझ रहा है; इनके आधार पर सही सहायता दी जा सकती है।"
     },
     {
       "id": "DAILY_2026_12_08_Q08",
-      "q": "Many learners whose first language is Hindi pronounce the English words 'vest' and 'west' in the same way. This is most likely due to:",
+      "q": "एक बच्चा 'स्कूल' को 'इस्कूल' और 'स्टेशन' को 'इस्टेशन' बोलता है। इसका सबसे संभावित कारण है—",
       "o": [
-        "overgeneralisation of a grammar rule",
-        "interference from the first language",
-        "lack of interest in learning English",
-        "a speech disorder such as stuttering"
+        "बच्चे की लापरवाही",
+        "बच्चे में बौद्धिक अक्षमता",
+        "उसकी मातृभाषा या क्षेत्रीय बोली का प्रभाव",
+        "पाठ्यपुस्तक में छपाई की भूल"
       ],
-      "a": 1,
-      "e": "Hindi does not separate the sounds /v/ and /w/ as two distinct sounds, so learners transfer their mother-tongue sound system to English (negative transfer)."
+      "a": 2,
+      "e": "कई क्षेत्रीय बोलियों में शब्द के आरंभ में आए संयुक्त व्यंजन (जैसे 'स्क', 'स्ट') से पहले 'इ' जोड़कर बोलने की प्रवृत्ति होती है; यह मातृभाषा का स्वाभाविक प्रभाव है।"
     },
     {
       "id": "DAILY_2026_12_08_Q09",
-      "q": "Reading a newspaper article quickly just to get its general idea or gist is called:",
+      "q": "भाषा-कौशलों के विकास का स्वाभाविक क्रम कौन-सा है?",
       "o": [
-        "scanning",
-        "intensive reading",
-        "skimming",
-        "loud reading"
+        "सुनना, बोलना, पढ़ना, लिखना",
+        "पढ़ना, लिखना, सुनना, बोलना",
+        "बोलना, सुनना, लिखना, पढ़ना",
+        "लिखना, पढ़ना, बोलना, सुनना"
       ],
-      "a": 2,
-      "e": "Skimming is quick reading for the main idea; scanning, by contrast, is searching a text for a particular piece of information."
+      "a": 0,
+      "e": "बच्चा पहले सुनकर भाषा ग्रहण करता है, फिर बोलता है; पढ़ना और लिखना बाद में विकसित होते हैं।"
     },
     {
       "id": "DAILY_2026_12_08_Q10",
-      "q": "An approach to teaching writing that focuses on stages such as brainstorming, drafting, revising and editing is called the:",
+      "q": "निम्नलिखित में से कौन-से ग्रहणात्मक भाषा-कौशल हैं?",
       "o": [
-        "product approach",
-        "controlled writing approach",
-        "grammar-translation approach",
-        "process approach"
+        "बोलना और लिखना",
+        "सुनना और बोलना",
+        "पढ़ना और लिखना",
+        "सुनना और पढ़ना"
       ],
       "a": 3,
-      "e": "The process approach treats writing as a series of stages and values the learner's drafts and revisions, not only the final product."
+      "e": "सुनने और पढ़ने में व्यक्ति भाषा को ग्रहण करता है, इसलिए ये ग्रहणात्मक कौशल हैं; बोलना और लिखना अभिव्यक्तिपरक कौशल हैं।"
     },
     {
       "id": "DAILY_2026_12_08_Q11",
-      "q": "Which of the following is a pre-reading activity?",
+      "q": "मौन पठन का मुख्य लाभ है—",
       "o": [
-        "Looking at the title and pictures and predicting what the story will be about",
-        "Answering comprehension questions on the story",
-        "Writing a summary of the story",
-        "Writing a letter to a character from the story"
+        "शुद्ध उच्चारण का अभ्यास करना",
+        "आरोह-अवरोह के साथ पढ़ने का अभ्यास करना",
+        "पाठ का अर्थ समझते हुए तेज़ गति से पढ़ना",
+        "कक्षा में सबको एक साथ सुनाना"
       ],
-      "a": 0,
-      "e": "Pre-reading activities such as prediction activate learners' background knowledge and build interest before they read; the other tasks come after reading."
+      "a": 2,
+      "e": "मौन पठन में ध्यान अर्थ-ग्रहण पर रहता है और पढ़ने की गति बढ़ती है; उच्चारण और आरोह-अवरोह का अभ्यास सस्वर पठन से होता है।"
     },
     {
       "id": "DAILY_2026_12_08_Q12",
-      "q": "The 'Whole Language' approach to teaching reading emphasises:",
+      "q": "बच्चों के लेखन-कौशल के विकास के लिए सबसे उपयुक्त गतिविधि है—",
       "o": [
-        "learning the names of all the letters before reading any text",
-        "making meaning from meaningful, authentic texts in context",
-        "drilling phonics rules in isolation",
-        "reading aloud word by word with correct pronunciation"
+        "श्यामपट्ट से उत्तरों की नकल करवाना",
+        "उन्हें अपने अनुभवों पर अपने शब्दों में लिखने के अवसर देना",
+        "एक ही शब्द को बार-बार लिखवाना",
+        "निबंध रटवाकर लिखवाना"
       ],
       "a": 1,
-      "e": "The Whole Language approach treats reading as meaning-making and exposes children to real, meaningful texts rather than isolated drills of letters and sounds."
+      "e": "अपने अनुभवों पर स्वतंत्र लेखन से बच्चे सोचकर, अपनी भाषा में अभिव्यक्ति करना सीखते हैं, जो लेखन-कौशल का मूल उद्देश्य है।"
     },
     {
       "id": "DAILY_2026_12_08_Q13",
-      "q": "Asking learners to retell a story in their own words mainly helps the teacher assess their:",
+      "q": "भाषा में आकलन का मुख्य उद्देश्य है—",
       "o": [
-        "memorisation of the text",
-        "spelling ability",
-        "handwriting",
-        "comprehension of the story"
+        "बच्चों को उत्तीर्ण या अनुत्तीर्ण घोषित करना",
+        "बच्चों को अच्छे और कमज़ोर समूहों में बाँटना",
+        "अभिभावकों से बच्चों की शिकायत करना",
+        "बच्चों की प्रगति जानना और उसके आधार पर शिक्षण में सुधार करना"
       ],
       "a": 3,
-      "e": "Retelling in their own words shows whether learners have understood the events and ideas, not just memorised the sentences."
+      "e": "आकलन सीखने में सहायता के लिए होता है; इससे शिक्षक जान पाते हैं कि बच्चे कहाँ हैं और आगे शिक्षण कैसे बेहतर किया जाए।"
     },
     {
       "id": "DAILY_2026_12_08_Q14",
-      "q": "A purposeful collection of a learner's written work over a term — including drafts, final pieces and self-reflections — that shows the learner's progress is called a:",
+      "q": "पठन-बोध (पढ़कर समझने) के आकलन के लिए सबसे उपयुक्त प्रश्न होंगे—",
       "o": [
-        "checklist",
-        "portfolio",
-        "rating scale",
-        "anecdotal record"
+        "पाठ से शब्दशः उत्तर ढूँढकर लिखने वाले प्रश्न",
+        "ऐसे प्रश्न जिनके उत्तर के लिए बच्चे को पाठ समझकर, सोचकर अपने शब्दों में लिखना पड़े",
+        "लेखक के जन्म-वर्ष से संबंधित प्रश्न",
+        "कठिन शब्दों की वर्तनी से संबंधित प्रश्न"
       ],
       "a": 1,
-      "e": "A portfolio collects samples of a learner's work over time, giving evidence of growth and supporting continuous assessment."
+      "e": "सोचने और अपने शब्दों में उत्तर देने वाले प्रश्न यह दिखाते हैं कि बच्चे ने पाठ का अर्थ वास्तव में समझा है या नहीं।"
     },
     {
       "id": "DAILY_2026_12_08_Q15",
-      "q": "Learners read a story in which Ravi gives his umbrella to an old man and then walks home in the rain. Which question requires them to go beyond the literal information in the text?",
+      "q": "बच्चे के लिखित कार्य, चित्र और रचनाओं का समय-समय पर संग्रह करके उसकी प्रगति देखना किस आकलन-उपकरण का उदाहरण है?",
       "o": [
-        "What did Ravi give the old man?",
-        "How did Ravi get home?",
-        "What kind of person do you think Ravi is? Why?",
-        "What was the weather like in the story?"
+        "पोर्टफ़ोलियो (संचयिका)",
+        "उपाख्यानात्मक अभिलेख",
+        "निर्धारण मापनी",
+        "प्रश्न-बैंक"
       ],
-      "a": 2,
-      "e": "Judging Ravi's character requires learners to infer from his actions; the other questions can be answered directly from the text."
+      "a": 0,
+      "e": "पोर्टफ़ोलियो में बच्चे के कार्यों के नमूने लगातार संकलित किए जाते हैं, जिससे समय के साथ उसकी प्रगति दिखाई देती है।"
     },
     {
       "id": "DAILY_2026_12_08_Q16",
-      "q": "A test given to find out the specific areas in which learners are having difficulty in English, so that remedial teaching can be planned, is a/an:",
+      "q": "बच्चों की मौखिक अभिव्यक्ति का आकलन करने का सबसे उपयुक्त तरीका है—",
       "o": [
-        "diagnostic test",
-        "achievement test",
-        "aptitude test",
-        "proficiency test"
+        "लिखित परीक्षा लेना",
+        "बहुविकल्पीय प्रश्न-पत्र देना",
+        "किसी चित्र या अनुभव पर बातचीत करवाते हुए उनका अवलोकन करना",
+        "वर्तनी की परीक्षा लेना"
       ],
-      "a": 0,
-      "e": "A diagnostic test identifies learners' specific weaknesses so that the teacher can plan remedial instruction."
+      "a": 2,
+      "e": "मौखिक अभिव्यक्ति का आकलन बोलने की स्वाभाविक स्थिति में ही संभव है, इसलिए बातचीत के दौरान अवलोकन सबसे उपयुक्त है।"
     },
     {
       "id": "DAILY_2026_12_08_Q17",
-      "q": "Real objects such as fruits, coins and clothes that a teacher brings into class to teach vocabulary are called:",
+      "q": "भाषा-कक्षा में बाल-साहित्य (कहानी की किताबें, कविताएँ) का प्रमुख उपयोग है—",
       "o": [
-        "flashcards",
-        "realia",
-        "worksheets",
-        "flannel boards"
+        "व्याकरण के नियम रटवाना",
+        "परीक्षा के प्रश्न तैयार करना",
+        "बच्चों में पढ़ने की रुचि जगाना और उन्हें भाषा के विविध रूपों से परिचित कराना",
+        "कक्षा में अनुशासन बनाए रखना"
       ],
-      "a": 1,
-      "e": "Realia are real-life objects used as teaching aids; they make the meaning of new words concrete and memorable."
+      "a": 2,
+      "e": "रोचक बाल-साहित्य पढ़ने का आनंद देता है और बच्चों को भाषा के अलग-अलग प्रयोगों से परिचित कराता है।"
     },
     {
       "id": "DAILY_2026_12_08_Q18",
-      "q": "Which of the following is an example of authentic material for teaching English?",
+      "q": "कक्षा की दीवारों पर बच्चों के स्तर के पोस्टर, चार्ट, कविताएँ और उनकी अपनी रचनाएँ प्रदर्शित करना किस प्रकार का वातावरण बनाने में सहायक है?",
       "o": [
-        "A grammar exercise from the English textbook",
-        "A graded reader written for language learners",
-        "A bus timetable taken from the local bus stand",
-        "A worksheet prepared by the teacher"
+        "प्रिंट-समृद्ध वातावरण",
+        "प्रतिस्पर्धी वातावरण",
+        "परीक्षा-केंद्रित वातावरण",
+        "भय-आधारित वातावरण"
       ],
-      "a": 2,
-      "e": "Authentic materials are real-world texts not made for language teaching, such as timetables, menus and newspapers."
+      "a": 0,
+      "e": "आसपास लिखित सामग्री की उपस्थिति से बच्चे अक्षरों और शब्दों से सहज रूप से परिचित होते हैं; इसे प्रिंट-समृद्ध वातावरण कहते हैं।"
     },
     {
       "id": "DAILY_2026_12_08_Q19",
-      "q": "'Big Books' are used in the early primary classes mainly for:",
+      "q": "भाषा-कक्षा में समाचार-पत्र, विज्ञापन, रेल-टिकट और निमंत्रण-पत्र जैसी सामग्री का उपयोग करने का मुख्य उद्देश्य है—",
       "o": [
-        "testing the spelling of individual learners",
-        "practising the use of a dictionary",
-        "silent reading by advanced learners",
-        "shared reading, where the whole class can see the print and pictures as the teacher reads"
+        "पाठ्यपुस्तक की आवश्यकता समाप्त करना",
+        "बच्चों को वास्तविक जीवन में भाषा के प्रयोग से जोड़ना",
+        "केवल बच्चों का मनोरंजन करना",
+        "केवल कक्षा को सजाना"
       ],
-      "a": 3,
-      "e": "Big Books have large print and pictures so that a whole group can follow along during shared reading, building print awareness and interest in reading."
+      "a": 1,
+      "e": "ऐसी प्रामाणिक सामग्री दिखाती है कि दैनिक जीवन में भाषा का प्रयोग कैसे होता है, जिससे भाषा-शिक्षण सार्थक बनता है।"
     },
     {
       "id": "DAILY_2026_12_08_Q20",
-      "q": "According to the National Curriculum Framework (NCF) 2005, the textbook in a language classroom should be treated as:",
+      "q": "शिक्षण-अधिगम सामग्री का चयन करते समय सबसे महत्त्वपूर्ण बात क्या है?",
       "o": [
-        "only one of many resources, used along with materials from the learners' surroundings",
-        "the only source of knowledge, to be covered page by page",
-        "a book whose answers learners should memorise for examinations",
-        "a replacement for the teacher in the classroom"
+        "वह जितनी महँगी हो, उतनी अच्छी",
+        "वह केवल बाज़ार से खरीदी गई हो",
+        "वह आकर्षक हो, भले ही सीखने के उद्देश्य से न जुड़ी हो",
+        "वह बच्चों के स्तर, परिवेश और सीखने के उद्देश्य के अनुरूप हो"
       ],
-      "a": 0,
-      "e": "NCF 2005 asks teachers to move beyond textbook-centred teaching and use a variety of resources, including those from children's own environment."
+      "a": 3,
+      "e": "सामग्री तभी उपयोगी है जब वह बच्चों के स्तर और परिवेश से मेल खाए और सीखने के उद्देश्य को पूरा करे; स्थानीय, कम लागत वाली सामग्री भी प्रभावी होती है।"
     }
   ]
 }

@@ -25,6 +25,7 @@ import csv
 import datetime
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -35,6 +36,27 @@ ANSWER_INDEX = {'A': 0, 'B': 1, 'C': 2, 'D': 3}
 
 class ValidationError(Exception):
     pass
+
+
+_DEV = re.compile('[\u0900-\u097F]')
+_LAT = re.compile('[A-Za-z]')
+
+
+def hindi_problem(text: str, kind: str) -> str:
+    """STRICT HINDI MEDIUM (stet-hindi-app): same rule as pipeline/daily_agent.py hindi_problems()."""
+    text = re.sub(r'\([^()\u0900-\u097F]*\)', ' ', text)   # bracketed English term, e.g. (ZPD), is allowed
+    dev, lat = len(_DEV.findall(text)), len(_LAT.findall(text))
+    if kind == 'option':
+        if dev == 0 and len(re.findall('[A-Za-z]{3,}', text)) >= 2:
+            return 'option is in English, not Hindi'
+        if dev and lat > dev:
+            return 'option is mostly English'
+        return ''
+    if dev == 0:
+        return f'{kind} is not in Hindi (no Devanagari text)'
+    if lat > 0.25 * (dev + lat):
+        return f'{kind} is mostly English'
+    return ''
 
 
 def read_rows(csv_path: Path) -> list:
@@ -71,6 +93,12 @@ def validate_date_set(date: str, rows: list, size: int, seen_ids: dict) -> list:
         if not (r.get('question') or '').strip():
             raise ValidationError(f'{date}/{qid}: empty question text')
         opts = [(r.get(c) or '').strip() for c in OPTION_COLS]
+        for kind, text in [('question', r.get('question') or ''), ('explanation', r.get('explanation') or '')] + \
+                          [('option', o) for o in opts if o]:
+            p = hindi_problem(text, kind)
+            if p:
+                raise ValidationError(f'{date}/{qid}: {p} — this is the Hindi-medium app, every question, '
+                                      f'option and explanation must be in Hindi: {text[:60]!r}')
         if not opts[0] or not opts[1]:
             raise ValidationError(f'{date}/{qid}: option_a/option_b must not be empty')
         answer = (r.get('answer') or '').strip().upper()

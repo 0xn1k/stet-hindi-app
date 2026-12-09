@@ -11,14 +11,18 @@ IDs) deterministic so the agent only has to write the questions themselves.
 
 Date defaults to today in Asia/Kolkata.
 
-Rotation: taxonomy.csv rows in file order (214 subtopics), numbered 0..213. Slots per cycle =
-ceil(214 / 5) = 43. Day slot n = (date - 2026-12-01).days mod 43 covers indices [5n .. 5n+4] mod 214.
+Rotation: taxonomy.csv rows in file order, EXCLUDING subjects in ROTATION_EXCLUDE (this is the
+Hindi-medium app, so the ENGLISH language paper is not rotated here), numbered 0..N-1. Slots per
+cycle = ceil(N / 5). Day slot n = (date - 2026-12-01).days mod slots covers indices [5n .. 5n+4] mod N.
+
+STRICT HINDI MEDIUM: `append` refuses any question, option or explanation that is not written in
+Hindi (Devanagari) — see hindi_problems(). A bracketed English term such as "(ZPD)" is fine.
 
 questions.json for `append` is a JSON list of exactly 20 objects, in order, each:
     {"subject_id": "CDP", "question": "...", "options": ["...","...","...","..."],
      "answer": "B", "explanation": "..."}
 """
-import argparse, csv, io, json, os, sys
+import argparse, csv, io, json, os, re, sys
 from datetime import date as date_cls, datetime
 from zoneinfo import ZoneInfo
 
@@ -30,6 +34,7 @@ PER_DAY, QUIZ_SIZE = 5, 20
 COLUMNS = ['quiz_id', 'date', 'title', 'exam_tags', 'subject_id', 'duration_minutes', 'sequence',
            'question_id', 'question', 'option_a', 'option_b', 'option_c', 'option_d', 'answer',
            'explanation', 'status']
+ROTATION_EXCLUDE = {'ENGLISH'}   # Hindi-medium app: never rotate the English language paper
 DEFAULTS = {'title': 'दैनिक शिक्षक पात्रता क्विज़', 'exam_tags': 'CTET', 'duration_minutes': '10',
             'status': 'PUBLISHED'}
 
@@ -44,7 +49,31 @@ def load_csv(path):
 
 
 def taxonomy():
-    return load_csv(TAXONOMY_CSV)
+    return [t for t in load_csv(TAXONOMY_CSV) if t['subject_id'] not in ROTATION_EXCLUDE]
+
+
+_DEV = re.compile('[\u0900-\u097F]')
+_LAT = re.compile('[A-Za-z]')
+
+
+def hindi_problems(text, kind):
+    """Strict Hindi-medium check. Returns a problem string, or '' if the text is acceptable.
+    question/explanation: must contain Devanagari, and Latin letters may be at most 25% of all letters
+    (room for a bracketed English term like "(ZPD)"). option: may be pure numbers/symbols or a short
+    formula/abbreviation, but not English words."""
+    text = re.sub(r'\([^()\u0900-\u097F]*\)', ' ', text)   # bracketed English term, e.g. (ZPD), is allowed
+    dev, lat = len(_DEV.findall(text)), len(_LAT.findall(text))
+    if kind == 'option':
+        if dev == 0 and len(re.findall('[A-Za-z]{3,}', text)) >= 2:
+            return 'option is in English, not Hindi'
+        if dev and lat > dev:
+            return 'option is mostly English'
+        return ''
+    if dev == 0:
+        return f'{kind} is not in Hindi (no Devanagari text)'
+    if lat > 0.25 * (dev + lat):
+        return f'{kind} is mostly English ({100 * lat // (dev + lat)}% Latin letters)'
+    return ''
 
 
 def slots():
@@ -101,11 +130,20 @@ def cmd_append(a):
     if not isinstance(qs, list) or len(qs) != QUIZ_SIZE:
         sys.exit(f'append: expected a JSON list of exactly {QUIZ_SIZE} questions')
     valid_subjects = {t['subject_id'] for t in taxonomy()}
+    _, todays = topics_for(d)
     seen_q = set()
     for i, q in enumerate(qs, 1):
         opts = q.get('options') or []
         if q.get('subject_id') not in valid_subjects:
-            errs.append(f'Q{i:02d}: subject_id {q.get("subject_id")!r} not in taxonomy')
+            errs.append(f'Q{i:02d}: subject_id {q.get("subject_id")!r} not allowed in the Hindi-medium rotation')
+        elif q.get('subject_id') != todays[(i - 1) // 4]['subject_id']:
+            errs.append(f'Q{i:02d}: subject_id {q.get("subject_id")!r} but `topics` says '
+                        f'{todays[(i - 1) // 4]["subject_id"]!r} for this position')
+        for kind, text in [('question', q.get('question') or ''), ('explanation', q.get('explanation') or '')] + \
+                          [('option', str(o)) for o in opts]:
+            p = hindi_problems(text, kind)
+            if p:
+                errs.append(f'Q{i:02d}: {p} — this is the Hindi-medium app: {text[:60]!r}')
         if not (q.get('question') or '').strip():
             errs.append(f'Q{i:02d}: empty question')
         if len(opts) != 4 or any(not str(o).strip() for o in opts):

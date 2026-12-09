@@ -2,248 +2,248 @@
   "quiz_id": "DAILY_2026_12_07",
   "date": "2026-12-07",
   "title": "दैनिक शिक्षक पात्रता क्विज़",
-  "subject_id": "ENGLISH",
+  "subject_id": "HINDI",
   "duration_minutes": 10,
   "questions": [
     {
       "id": "DAILY_2026_12_07_Q01",
-      "q": "According to Stephen Krashen, language 'acquisition' differs from language 'learning' because acquisition is:",
+      "q": "भाषा 'अर्जन' के संबंध में कौन-सा कथन सही है?",
       "o": [
-        "a conscious process that focuses on knowing the rules of the language",
-        "a subconscious process that results from meaningful communication",
-        "possible only through formal classroom instruction",
-        "based mainly on drills and immediate error correction"
+        "यह व्याकरण के नियम रटने से होता है",
+        "यह स्वाभाविक परिवेश में सहज और अनौपचारिक रूप से होता है",
+        "यह केवल कक्षा में औपचारिक शिक्षण द्वारा होता है",
+        "यह केवल लिखित अभ्यास से संभव है"
       ],
       "a": 1,
-      "e": "Krashen describes acquisition as subconscious 'picking up' of language through meaningful interaction, whereas learning is conscious knowledge of rules gained through formal instruction."
+      "e": "भाषा-अर्जन बच्चे के परिवेश में बिना सचेत प्रयास के, सहज रूप से होता है—जैसे बच्चा घर में अपनी मातृभाषा सीखता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q02",
-      "q": "A teacher selects stories that are slightly above her learners' present level but which they can still understand with the help of pictures and context. This practice is based on:",
+      "q": "भाषा 'अधिगम' के बारे में कौन-सा कथन सबसे उपयुक्त है?",
       "o": [
-        "Krashen's Input Hypothesis (i + 1)",
-        "Skinner's theory of operant conditioning",
-        "Piaget's stage of formal operations",
-        "the Grammar-Translation Method"
+        "यह सचेत प्रयास से, प्रायः औपचारिक परिवेश (जैसे विद्यालय) में होता है",
+        "यह बिना किसी प्रयास के जन्म से ही पूर्ण हो जाता है",
+        "इसमें परिवेश और अभ्यास की कोई भूमिका नहीं होती",
+        "यह केवल मातृभाषा के लिए ही संभव है"
       ],
       "a": 0,
-      "e": "Krashen's Input Hypothesis states that we acquire language when we understand input that is a little beyond our current level (i + 1), supported by context."
+      "e": "भाषा-अधिगम में सीखने वाला सचेत रूप से प्रयास करता है और प्रायः नियमों की जानकारी औपचारिक शिक्षण से प्राप्त करता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q03",
-      "q": "According to Krashen's Affective Filter Hypothesis, which classroom condition is most likely to block language acquisition?",
+      "q": "नोम चॉम्स्की के अनुसार बच्चों में भाषा सीखने की जो जन्मजात क्षमता होती है, उसे कहा जाता है—",
       "o": [
-        "Low anxiety and a friendly atmosphere",
-        "Plenty of meaningful and interesting input",
-        "High anxiety and fear of being laughed at for mistakes",
-        "Strong motivation and self-confidence"
+        "समीपस्थ विकास का क्षेत्र (ZPD)",
+        "अनुबंधित अनुक्रिया",
+        "पाड़ (स्कैफ़ोल्डिंग)",
+        "भाषा अर्जन उपकरण (LAD)"
       ],
-      "a": 2,
-      "e": "High anxiety, low motivation and low self-confidence raise the 'affective filter', which prevents comprehensible input from being acquired."
+      "a": 3,
+      "e": "चॉम्स्की ने माना कि हर बच्चे में भाषा सीखने की जन्मजात क्षमता होती है, जिसे उन्होंने भाषा अर्जन उपकरण (LAD) कहा।"
     },
     {
       "id": "DAILY_2026_12_07_Q04",
-      "q": "Noam Chomsky argued that every child is born with an innate ability to acquire language. He called this inborn mechanism the:",
+      "q": "लेव वाइगोत्स्की के अनुसार बच्चे के भाषा-विकास में सबसे महत्त्वपूर्ण भूमिका किसकी होती है?",
       "o": [
-        "Zone of Proximal Development",
-        "Schema",
-        "Scaffolding",
-        "Language Acquisition Device (LAD)"
+        "केवल जैविक परिपक्वता",
+        "पुरस्कार और दंड",
+        "सामाजिक अंतःक्रिया",
+        "व्याकरण के नियमों को रटना"
       ],
-      "a": 3,
-      "e": "Chomsky proposed the Language Acquisition Device, an innate capacity that allows children to work out the rules of the language around them; ZPD and scaffolding are associated with Vygotsky's ideas."
+      "a": 2,
+      "e": "वाइगोत्स्की के सामाजिक-सांस्कृतिक सिद्धांत के अनुसार बच्चा दूसरों के साथ बातचीत और अंतःक्रिया के माध्यम से भाषा सीखता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q05",
-      "q": "In which order are the four language skills generally developed when a child learns a language naturally?",
+      "q": "भाषा शिक्षण में 'ज्ञात से अज्ञात की ओर' सिद्धांत का आशय है—",
       "o": [
-        "Reading, Writing, Listening, Speaking",
-        "Speaking, Listening, Writing, Reading",
-        "Listening, Speaking, Reading, Writing",
-        "Writing, Reading, Speaking, Listening"
+        "पहले कठिन शब्द और फिर सरल शब्द पढ़ाना",
+        "बच्चों के अनुभवों को कक्षा से बाहर रखना",
+        "बच्चों के पूर्व ज्ञान और परिचित अनुभवों से जोड़ते हुए नई बातें सिखाना",
+        "केवल पाठ्यपुस्तक में दी गई बातें ही पढ़ाना"
       ],
       "a": 2,
-      "e": "Children first listen and understand, then speak, and only later learn to read and write; this natural sequence is often called LSRW."
+      "e": "बच्चे जो पहले से जानते हैं, उससे जोड़कर नई जानकारी देने पर अधिगम सार्थक और स्थायी होता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q06",
-      "q": "According to the National Curriculum Framework (NCF) 2005, the presence of many languages in an Indian classroom should be treated as:",
+      "q": "'पाठ्यचर्या के आर-पार भाषा' का आशय है—",
       "o": [
-        "a problem that is solved by allowing only English in class",
-        "a hindrance to fair assessment of learners",
-        "something unrelated to the learning of English",
-        "a resource that the teacher can use for language learning"
+        "भाषा को केवल एक अलग विषय के रूप में पढ़ाया जाए",
+        "भाषा का विकास केवल भाषा की कक्षा में नहीं, बल्कि सभी विषयों के शिक्षण के दौरान होता है",
+        "अन्य विषयों की कक्षाओं में भाषा पर ध्यान न दिया जाए",
+        "सभी विषय केवल अंग्रेज़ी माध्यम में पढ़ाए जाएँ"
       ],
-      "a": 3,
-      "e": "NCF 2005 views multilingualism as a resource and recommends that children's home languages be used to support learning, including the learning of English."
+      "a": 1,
+      "e": "राष्ट्रीय पाठ्यचर्या की रूपरेखा 2005 के अनुसार गणित, विज्ञान, सामाजिक विज्ञान आदि सभी विषयों में भाषा का प्रयोग होता है, इसलिए हर विषय भाषा-विकास में योगदान देता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q07",
-      "q": "A teacher begins a lesson on 'Seasons' by asking learners what they like to do on a rainy day. Which principle of language teaching is she following?",
+      "q": "शिक्षक को कक्षा में स्वयं शुद्ध और स्पष्ट उच्चारण करना चाहिए, क्योंकि छोटे बच्चे भाषा बहुत हद तक ______ से सीखते हैं।",
       "o": [
-        "From known to unknown",
-        "From abstract to concrete",
-        "From complex to simple",
-        "From rules to examples"
+        "अनुकरण",
+        "दंड",
+        "अनुवाद",
+        "रटने"
       ],
       "a": 0,
-      "e": "By starting from the learners' own experiences (the known) she builds a bridge to new language and content (the unknown)."
+      "e": "छोटे बच्चे अपने आसपास के लोगों के बोलने के ढंग का अनुकरण करते हैं, इसलिए शिक्षक का उच्चारण उनके लिए आदर्श बनता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q08",
-      "q": "A child says, 'I goed to the market yesterday.' A language teacher should understand that this error shows the child:",
+      "q": "भाषा सबसे प्रभावी ढंग से तब सीखी जाती है, जब—",
       "o": [
-        "has not learnt anything about English",
-        "is over-generalising the past tense rule, which is a natural stage in learning",
-        "should be stopped and punished so the error does not become a habit",
-        "is simply copying what adults around him say"
+        "अलग-अलग शब्दों की लंबी सूचियाँ रटाई जाएँ",
+        "केवल व्याकरण के नियम पढ़ाए जाएँ",
+        "त्रुटि करने पर तुरंत दंड दिया जाए",
+        "उसका प्रयोग वास्तविक और अर्थपूर्ण संदर्भों में किया जाए"
       ],
-      "a": 1,
-      "e": "Adding '-ed' to 'go' shows the child has formed the regular past-tense rule and is applying it too widely; such errors are a sign of learning, not failure."
+      "a": 3,
+      "e": "भाषा संप्रेषण का साधन है; जब बच्चे उसे सार्थक परिस्थितियों में प्रयोग करते हैं, तब सीखना स्वाभाविक और स्थायी होता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q09",
-      "q": "Listening is considered an active process because the listener:",
+      "q": "प्राथमिक कक्षाओं में 'सुनने' के कौशल के विकास के लिए सबसे उपयुक्त गतिविधि है—",
       "o": [
-        "only receives sounds without any mental effort",
-        "has to repeat every word that is heard",
-        "constructs meaning by interpreting what is heard with the help of context and prior knowledge",
-        "does not need to pay attention to the speaker"
+        "पाठ्यपुस्तक के प्रश्नोत्तर की नकल करवाना",
+        "वर्तनी के नियम रटवाना",
+        "सुलेख का अभ्यास करवाना",
+        "कहानी सुनाकर उस पर बच्चों से बातचीत और प्रश्न करना"
       ],
-      "a": 2,
-      "e": "A good listener actively processes sounds, uses context and background knowledge, and predicts and interprets in order to make meaning."
+      "a": 3,
+      "e": "कहानी सुनना और उस पर बातचीत करना बच्चों को ध्यान से सुनने और सुने हुए का अर्थ समझने के अवसर देता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q10",
-      "q": "Which of the following pairs consists of productive skills of language?",
+      "q": "कक्षा में बच्चों को बोलने के भरपूर अवसर देने का मुख्य उद्देश्य है—",
       "o": [
-        "Listening and Reading",
-        "Listening and Speaking",
-        "Reading and Writing",
-        "Speaking and Writing"
+        "कक्षा में अनुशासन बनाए रखना",
+        "शिक्षक द्वारा पाठ्यक्रम जल्दी पूरा करना",
+        "बच्चे अपने विचार और अनुभव आत्मविश्वास के साथ अभिव्यक्त कर सकें",
+        "बच्चों को केवल परीक्षा के लिए तैयार करना"
       ],
-      "a": 3,
-      "e": "Speaking and writing are productive skills because the learner produces language; listening and reading are receptive skills."
+      "a": 2,
+      "e": "बोलने के अवसर मिलने से बच्चों की मौखिक अभिव्यक्ति और आत्मविश्वास दोनों का विकास होता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q11",
-      "q": "Which activity will best help Class 3 learners develop their speaking skills in English?",
+      "q": "कक्षा 2 का एक बच्चा अपनी बात कहते समय अपनी क्षेत्रीय बोली के शब्दों का प्रयोग करता है। शिक्षक को क्या करना चाहिए?",
       "o": [
-        "Role play of a shopping scene in pairs",
-        "Copying sentences from the blackboard",
-        "Silent reading of a lesson",
-        "Writing answers to questions in the notebook"
+        "उसकी बात को महत्त्व देते हुए धीरे-धीरे उसे मानक भाषा से परिचित कराना",
+        "उसे तुरंत टोककर केवल मानक भाषा में बोलने को कहना",
+        "जब तक वह मानक भाषा न सीख ले, उसे बोलने से रोकना",
+        "कक्षा के सामने उसके उच्चारण का मज़ाक बनाना"
       ],
       "a": 0,
-      "e": "Role play gives every learner a meaningful situation and a reason to speak; the other activities involve writing or reading, not speaking."
+      "e": "बच्चे की बोली का सम्मान करने से वह बोलने में झिझकता नहीं; उसी को आधार बनाकर मानक भाषा सिखाना अधिक प्रभावी होता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q12",
-      "q": "Learners listen to a railway station announcement only to find out the platform number of their train. This type of listening is:",
+      "q": "'सुनना' कौशल के बारे में कौन-सा कथन सही है?",
       "o": [
-        "listening for gist",
-        "listening for specific information",
-        "extensive listening",
-        "appreciative listening"
+        "सुनने में किसी प्रकार के मानसिक प्रयास की आवश्यकता नहीं होती",
+        "सुनना एक सक्रिय प्रक्रिया है, जिसमें सुनी हुई बात का अर्थ ग्रहण करना शामिल है",
+        "सुनने का कौशल केवल उच्च कक्षाओं में विकसित किया जाता है",
+        "सुनने का बोलने के कौशल से कोई संबंध नहीं है"
       ],
       "a": 1,
-      "e": "When the listener attends only to a particular detail (here, the platform number) and ignores the rest, it is listening for specific information."
+      "e": "ध्यान से सुनने में ध्वनियों को पहचानना, अर्थ समझना और उस पर सोचना शामिल है, इसलिए यह एक सक्रिय मानसिक प्रक्रिया है।"
     },
     {
       "id": "DAILY_2026_12_07_Q13",
-      "q": "A child says, 'I want some water.' According to M.A.K. Halliday, this utterance mainly serves the ______ function of language.",
+      "q": "'भाषा चिंतन का साधन है'—इस कथन का आशय है:",
       "o": [
-        "instrumental",
-        "regulatory",
-        "heuristic",
-        "imaginative"
+        "हम भाषा के माध्यम से सोचते, तर्क करते और अवधारणाएँ बनाते हैं",
+        "भाषा का प्रयोग केवल बोलने के लिए होता है",
+        "भाषा का सोचने की प्रक्रिया से कोई संबंध नहीं है",
+        "विचार केवल चित्रों के माध्यम से बनते हैं"
       ],
       "a": 0,
-      "e": "Halliday's instrumental function is the 'I want' function, where language is used to get needs satisfied."
+      "e": "भाषा केवल संप्रेषण का माध्यम नहीं है; विचार करने, तर्क करने और नई अवधारणाएँ बनाने में भी भाषा की केंद्रीय भूमिका होती है।"
     },
     {
       "id": "DAILY_2026_12_07_Q14",
-      "q": "A young child keeps asking, 'Why is the sky blue? Why do birds fly?' According to Halliday, the child is using the ______ function of language.",
+      "q": "भाषा के माध्यम से समाज अपनी संस्कृति, परंपराएँ और ज्ञान एक पीढ़ी से दूसरी पीढ़ी तक पहुँचाता है। यह भाषा का कौन-सा कार्य है?",
       "o": [
-        "interactional",
-        "personal",
-        "heuristic",
-        "regulatory"
+        "केवल मनोरंजन करना",
+        "ध्वनियों का उच्चारण सुधारना",
+        "नई लिपि का निर्माण करना",
+        "सांस्कृतिक धरोहर का संरक्षण और हस्तांतरण"
       ],
-      "a": 2,
-      "e": "The heuristic function ('tell me why') is the use of language to explore, ask questions and learn about the world."
+      "a": 3,
+      "e": "लोकगीत, कहानियाँ, कहावतें और लिखित साहित्य भाषा के माध्यम से ही आगे की पीढ़ियों तक पहुँचते हैं।"
     },
     {
       "id": "DAILY_2026_12_07_Q15",
-      "q": "According to Lev Vygotsky, the 'private speech' of young children (talking aloud to themselves while working) is important because it:",
+      "q": "किसी से मिलने पर 'नमस्ते, आप कैसे हैं?' कहना भाषा के किस कार्य का उदाहरण है?",
       "o": [
-        "shows that children are egocentric and should be discouraged",
-        "is a sign of a speech disorder",
-        "is meant only to attract the attention of adults",
-        "helps children guide and regulate their own thinking and actions"
+        "तार्किक विश्लेषण करना",
+        "सामाजिक संबंध बनाना और बनाए रखना",
+        "वैज्ञानिक तथ्य प्रस्तुत करना",
+        "किसी समस्या का समाधान खोजना"
       ],
-      "a": 3,
-      "e": "Vygotsky saw private speech as a tool of thought that children use for self-guidance; it later becomes inner speech."
+      "a": 1,
+      "e": "अभिवादन और कुशल-क्षेम पूछना लोगों के बीच आपसी संबंध बनाने और उन्हें मज़बूत करने का काम करता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q16",
-      "q": "The idea of 'Language Across the Curriculum' emphasises that:",
+      "q": "भाषा के संबंध में कौन-सा कथन सही है?",
       "o": [
-        "language is learnt only during the language period",
-        "every subject class is also a place for language development, because language is the medium of learning in all subjects",
-        "English must be the medium of instruction for all subjects",
-        "grammar rules should be taught in every subject period"
+        "भाषा केवल विद्यालय में ही सीखी जाती है",
+        "भाषा का प्रमुख कार्य केवल लिखना है",
+        "भाषा व्यक्ति की सामाजिक और सांस्कृतिक पहचान से जुड़ी होती है",
+        "भाषा स्थिर रहती है, उसमें कभी परिवर्तन नहीं होता"
       ],
-      "a": 1,
-      "e": "Language Across the Curriculum recognises that learners use and develop language while learning every subject, so all teachers share responsibility for language growth."
+      "a": 2,
+      "e": "बच्चे की भाषा उसके परिवार, समुदाय और संस्कृति से जुड़ी होती है, इसलिए कक्षा में उसकी भाषा का सम्मान आवश्यक है।"
     },
     {
       "id": "DAILY_2026_12_07_Q17",
-      "q": "In the inductive method of teaching grammar, the teacher:",
+      "q": "प्राथमिक स्तर पर व्याकरण-शिक्षण का सबसे उपयुक्त तरीका है—",
       "o": [
-        "states the rule first and then gives examples",
-        "asks learners to memorise the definitions of grammatical terms",
-        "presents several examples and helps learners discover the rule themselves",
-        "translates English sentences into the mother tongue"
+        "भाषा-प्रयोग के संदर्भ में, उदाहरणों के माध्यम से सहज रूप से सिखाना",
+        "व्याकरण की परिभाषाएँ रटवाना",
+        "नियमों की सूची बार-बार लिखवाना",
+        "अलग से व्याकरण का औपचारिक व्याख्यान देना"
       ],
-      "a": 2,
-      "e": "The inductive method moves from examples to the rule, so learners work out the rule; the deductive method gives the rule first."
+      "a": 0,
+      "e": "छोटे बच्चे व्याकरण को नियमों की बजाय भाषा के प्रयोग से बेहतर समझते हैं; संदर्भ में व्याकरण सिखाना अधिक सार्थक होता है।"
     },
     {
       "id": "DAILY_2026_12_07_Q18",
-      "q": "At the primary level, grammar is best taught:",
+      "q": "शिक्षक पहले अनेक वाक्य-उदाहरण प्रस्तुत करता है और फिर बच्चों से स्वयं नियम निकलवाता है। यह व्याकरण-शिक्षण की कौन-सी विधि है?",
       "o": [
-        "in context, through the meaningful use of language",
-        "by making learners memorise rules and definitions",
-        "through isolated drills unrelated to any text",
-        "before children are allowed to speak or write"
+        "निगमन विधि",
+        "अनुवाद विधि",
+        "आगमन विधि",
+        "व्याख्यान विधि"
       ],
-      "a": 0,
-      "e": "Grammar learnt in context while using language for real purposes is understood and retained better than rules memorised in isolation."
+      "a": 2,
+      "e": "आगमन विधि में उदाहरणों से नियम की ओर बढ़ा जाता है, जबकि निगमन विधि में पहले नियम बताकर फिर उदाहरण दिए जाते हैं।"
     },
     {
       "id": "DAILY_2026_12_07_Q19",
-      "q": "Grammar that describes how people actually use a language, without judging their usage as 'correct' or 'incorrect', is called:",
+      "q": "भाषा-शिक्षण में व्याकरण के ज्ञान का मुख्य उद्देश्य है—",
       "o": [
-        "prescriptive grammar",
-        "traditional grammar",
-        "pedagogic grammar",
-        "descriptive grammar"
+        "व्याकरण की परिभाषाएँ याद करवाना",
+        "केवल परीक्षा में अंक प्राप्त करना",
+        "बच्चों की बोलचाल की भाषा को हतोत्साहित करना",
+        "भाषा के शुद्ध और प्रभावी प्रयोग में सहायता करना"
       ],
       "a": 3,
-      "e": "Descriptive grammar records actual usage, whereas prescriptive (traditional) grammar lays down rules about how people should use the language."
+      "e": "व्याकरण भाषा की संरचना समझने में मदद करता है, जिससे बच्चे भाषा का शुद्ध और प्रभावशाली प्रयोग कर पाते हैं।"
     },
     {
       "id": "DAILY_2026_12_07_Q20",
-      "q": "The concept of 'communicative competence', which includes knowing how to use language appropriately in social situations and not merely knowing grammatical rules, was introduced by:",
+      "q": "बच्चे विद्यालय आने से पहले ही अपनी भाषा के अनेक वाक्य सही ढंग से बोल लेते हैं। इससे स्पष्ट होता है कि—",
       "o": [
-        "Noam Chomsky",
-        "Dell Hymes",
-        "B.F. Skinner",
-        "Jean Piaget"
+        "बच्चे जन्म से ही व्याकरण की परिभाषाएँ जानते हैं",
+        "भाषा-प्रयोग की क्षमता व्याकरण के औपचारिक नियम सीखे बिना भी विकसित हो जाती है",
+        "विद्यालय में भाषा-शिक्षण की कोई आवश्यकता नहीं है",
+        "बच्चे केवल रटकर ही बोलना सीखते हैं"
       ],
       "a": 1,
-      "e": "Dell Hymes proposed communicative competence as a response to Chomsky's narrower idea of grammatical competence, stressing appropriate use of language in context."
+      "e": "बच्चे परिवेश से भाषा के नियमों को अनजाने में आत्मसात कर लेते हैं; औपचारिक व्याकरण बाद में इस समझ को व्यवस्थित करता है।"
     }
   ]
 }
